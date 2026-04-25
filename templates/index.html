@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Land Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">AI Land Predictor</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<div class="main-container">
+    <h1>Find Smart Property Prices</h1>
+    <p class="subtitle">AI-powered prediction with real location intelligence</p>
+
+    <form method="POST" class="search-box">
+        <input 
+            type="text" 
+            name="text" 
+            placeholder="Example: 2BHK in Adyar under 1 crore near school"
+            required
+        >
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+    <div class="result-card">
+        <h2>Predicted Price</h2>
+        <h1>₹ {{ prediction }}</h1>
+
+        <div class="details-grid">
+            <div>Location: {{ features.location }}</div>
+            <div>Area: {{ features.area_sqft }} sqft</div>
+            <div>BHK: {{ features.bedrooms }}</div>
+            <div>Type: {{ features.land_type }}</div>
+            <div>School Distance: {{ features.distance_school | round(2) }} m</div>
+            <div>Hospital Distance: {{ features.distance_hospital | round(2) }} m</div>
+        </div>
+    </div>
+
+    <div class="map-card">
+        <h2>Nearby Map Intelligence</h2>
+        {{ map_html | safe }}
+    </div>
+
+    <div class="recommend-card">
+        <h2>Recommended Properties</h2>
+
+        <div class="recommend-grid">
+            {% for item in recommendations %}
+            <div class="recommend-item">
+                <h3>{{ item.location }}</h3>
+                <p>{{ item.bedrooms }} BHK | {{ item.area_sqft }} sqft</p>
+                <p>{{ item.land_type }}</p>
+                <h2>₹ {{ item.predicted_price }}</h2>
+                <span>Match Score: {{ item.score }}%</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>

@@ -1,0 +1,2001 @@
+location,area_sqft,bedrooms,land_type,distance_school,distance_hospital,price
+Medavakkam,2563,4,commercial,983,1129,26135690
+Velachery,2976,4,residential,635,108,45203930
+Thiruvanmiyur,1485,5,residential,514,626,34854260
+T Nagar,1639,1,commercial,1645,88,41039230
+Thoraipakkam,2134,4,residential,719,1772,29302170
+Red Hills,731,4,commercial,1537,1571,5577310
+Pallikaranai,800,2,commercial,743,1985,8983450
+Sholinganallur,1860,4,residential,1290,1917,24638820
+Madipakkam,1013,1,commercial,1124,91,10726660
+Red Hills,2749,1,commercial,917,1391,19291510
+Tambaram,1847,4,commercial,288,1355,17154400
+Pammal,1521,2,residential,1769,124,13135090
+Thoraipakkam,1307,2,commercial,211,1014,17893390
+Kotturpuram,723,5,commercial,615,885,17312850
+Vadapalani,1757,4,commercial,1256,1846,30332360
+Mogappair,1501,2,commercial,1190,1429,20446840
+Saidapet,1159,5,commercial,1857,711,18013710
+Triplicane,1750,5,residential,526,808,32191380
+Thoraipakkam,1277,2,commercial,1521,953,17425330
+Red Hills,1413,5,commercial,1299,937,10538570
+Egmore,2946,1,commercial,394,264,67877740
+Royapettah,1079,4,residential,994,447,22112420
+Mylapore,969,5,commercial,1540,1580,23865800
+Sholinganallur,2405,5,residential,599,596,31961210
+Pallikaranai,2154,1,commercial,1039,305,23779850
+Guindy,2575,2,residential,567,607,41447370
+ECR,1156,2,commercial,738,301,18747060
+Ashok Nagar,2410,4,residential,229,130,43963350
+Red Hills,1459,3,residential,387,1453,10585530
+OMR,951,2,residential,85,233,11698430
+Velachery,827,2,commercial,295,1777,12619170
+ECR,727,2,commercial,1993,1673,11765430
+Ambattur,2295,3,commercial,1689,121,21015710
+Guindy,1027,1,commercial,1944,1735,16415400
+Velachery,1634,3,commercial,1856,1460,24808800
+Chromepet,1594,2,residential,454,432,15403020
+Thiruvanmiyur,2699,3,residential,460,1393,62448280
+Triplicane,2243,4,commercial,485,1557,40887470
+Kotturpuram,1685,1,residential,748,52,38865520
+T Nagar,1078,4,residential,1078,935,27458700
+Purasawalkam,821,1,residential,1992,1078,13964280
+Tambaram,1368,4,residential,741,382,12859670
+ECR,2209,2,residential,1359,1423,35519130
+Kotturpuram,2071,4,residential,1599,1534,48091690
+Besant Nagar,2238,3,residential,1789,1595,58484750
+Tondiarpet,2332,3,residential,1794,1973,22435380
+Pallikaranai,1256,3,commercial,1653,606,14159110
+Karapakkam,2050,2,residential,1009,950,24811550
+Medavakkam,776,3,residential,742,1187,8125420
+Villivakkam,2396,4,commercial,269,390,25728950
+Alandur,2508,3,residential,1090,1834,35434140
+Perungudi,1161,1,residential,1952,533,16285080
+Kotturpuram,2731,5,residential,642,461,63512460
+Anna Nagar,1173,3,residential,1166,1418,24967980
+Madipakkam,1462,5,commercial,1272,918,16000680
+Purasawalkam,692,4,commercial,817,312,12310670
+ECR,1319,4,commercial,1400,364,21619440
+Keelkattalai,1089,3,residential,970,1133,10701680
+Tambaram,1838,2,commercial,1185,1978,16703630
+Kilpauk,1050,2,residential,75,1080,22303050
+Vadapalani,1391,2,residential,1813,1170,23809550
+Kolathur,2639,4,commercial,282,1825,26902900
+Anna Nagar,837,1,commercial,1564,999,17608840
+Kilpauk,1611,1,residential,1192,228,33912280
+Ashok Nagar,2064,4,residential,928,1490,37646000
+Perungudi,745,4,residential,1367,103,10957530
+Perungudi,2327,3,commercial,1175,1299,32917290
+Tondiarpet,1477,3,residential,337,1184,14417290
+Nungambakkam,1455,5,residential,312,1823,38491480
+Kodambakkam,843,2,residential,112,147,15462520
+Ashok Nagar,2152,5,commercial,522,364,39445340
+Tondiarpet,1405,3,commercial,1045,303,13733130
+Purasawalkam,2554,5,commercial,711,987,44092970
+Medavakkam,2938,5,residential,369,193,30103830
+Pammal,2982,4,residential,847,1138,25859130
+Nungambakkam,2438,4,commercial,1718,501,63882060
+Purasawalkam,785,3,commercial,1446,615,13698100
+Egmore,1571,3,commercial,1258,1073,36477180
+Besant Nagar,2971,3,commercial,747,710,77630250
+Purasawalkam,1896,2,residential,284,1011,32477360
+Adyar,2211,1,commercial,332,1194,48727640
+Madhavaram,1745,4,residential,656,1586,15336260
+Purasawalkam,672,4,residential,1165,635,11940350
+Kodambakkam,626,1,commercial,887,1655,11307450
+Kolathur,1773,2,residential,1205,115,17965150
+Besant Nagar,776,4,commercial,916,1643,20664480
+Madhavaram,1693,3,commercial,135,1603,14769630
+OMR,1311,1,residential,526,58,15853380
+Thiruvanmiyur,2133,4,residential,1551,1271,49530610
+Madhavaram,2008,5,residential,99,436,17795610
+Tambaram,1737,3,commercial,1477,918,15972430
+Madipakkam,2482,2,commercial,1109,527,26284470
+Ashok Nagar,1076,4,commercial,918,1871,19847260
+Purasawalkam,1852,1,residential,1941,159,31530590
+KK Nagar,1757,1,commercial,1584,1014,29899240
+Perambur,682,2,residential,1796,524,7691240
+Karapakkam,2200,1,residential,194,978,26501180
+Avadi,2649,3,commercial,984,1656,20202060
+Ambattur,2021,2,commercial,1744,1761,18331360
+Anna Nagar,1143,5,commercial,461,456,24711710
+Guindy,1587,2,residential,389,584,25649190
+Kodambakkam,1882,4,residential,1650,1650,34327500
+Tambaram,1785,5,residential,989,885,16730150
+Porur,2248,3,commercial,1285,212,27353270
+Adyar,1820,2,commercial,1596,631,40234960
+Red Hills,2946,5,residential,1908,71,21273760
+Avadi,693,2,commercial,1940,1370,5345700
+Mogappair,1297,1,commercial,1946,1191,17514560
+Mogappair,1518,5,commercial,531,853,21182330
+Pallikaranai,666,3,residential,1806,1585,7622300
+OMR,1907,5,residential,114,1933,23550980
+Thiruvanmiyur,871,3,commercial,445,1946,20382910
+Guindy,2624,1,commercial,70,52,42128420
+Kotturpuram,1751,2,residential,1873,641,40453710
+Red Hills,2911,3,residential,1462,214,20745340
+Tondiarpet,1094,4,residential,1623,587,10888370
+Avadi,762,4,residential,1774,1310,6173900
+Mylapore,1885,4,commercial,633,816,45775710
+Sholinganallur,1507,2,commercial,623,1207,19811570
+Thoraipakkam,1863,1,commercial,526,1512,25213720
+Avadi,2442,2,residential,994,1998,18485380
+Kolathur,2113,5,residential,1396,1664,21743640
+Sholinganallur,2485,5,commercial,1258,1673,32925180
+Villivakkam,1629,4,residential,1909,1788,17537530
+Ashok Nagar,2248,5,residential,136,377,41192120
+Triplicane,1339,4,commercial,973,1683,24586030
+Tambaram,1777,2,commercial,107,433,16270330
+Kodambakkam,2129,5,commercial,342,256,39044660
+Pammal,823,3,residential,1038,1973,7314680
+T Nagar,1140,3,commercial,715,177,28907170
+Besant Nagar,2749,2,commercial,441,1043,71710230
+Besant Nagar,1174,5,commercial,753,1805,31164150
+Vadapalani,1155,1,commercial,972,958,19698080
+Red Hills,2440,1,commercial,1506,586,17131260
+OMR,1509,3,commercial,721,948,18484030
+Kotturpuram,2870,5,commercial,1872,876,66631360
+Perambur,2961,2,residential,1707,711,32757210
+Ambattur,2763,1,commercial,690,1632,24917220
+Keelkattalai,1032,3,residential,1822,1439,10105340
+KK Nagar,1858,3,residential,97,1355,31976950
+T Nagar,1680,2,commercial,978,131,42245860
+Anna Nagar,871,2,residential,298,990,18536500
+Triplicane,1710,1,residential,402,177,30902820
+Perungudi,1042,5,residential,576,1930,15232000
+Thiruvanmiyur,1883,1,residential,129,1787,43381070
+OMR,1373,3,commercial,1675,1195,16794450
+Pammal,2778,3,commercial,595,112,24028770
+Egmore,1104,1,commercial,1428,1762,25400120
+Ambattur,628,4,residential,1686,401,6151660
+Medavakkam,2124,5,residential,1414,114,21914740
+Kilpauk,2330,1,residential,354,183,49054980
+Pallikaranai,1197,4,commercial,567,280,13727450
+Pallavaram,2531,1,commercial,527,1567,25370970
+Pammal,1940,3,commercial,1388,778,16839480
+Red Hills,2573,3,residential,1785,467,18353070
+Kodambakkam,2989,2,residential,1299,206,54028810
+Ashok Nagar,1876,5,commercial,1871,715,34395850
+Vadapalani,1368,4,residential,1708,1724,23701640
+Adyar,961,4,commercial,1988,872,21607720
+Thiruvanmiyur,1169,3,residential,1661,1147,27208070
+T Nagar,957,2,commercial,1947,1531,24066410
+ECR,1108,2,commercial,452,787,17973920
+Madhavaram,1548,5,residential,1120,1254,13801840
+Ashok Nagar,1900,5,commercial,489,1423,34868630
+Royapettah,1688,5,commercial,366,1172,34444820
+Kotturpuram,1373,4,commercial,1461,212,32097470
+Kotturpuram,1055,5,commercial,281,680,24973750
+Adyar,867,5,residential,50,1417,19764820
+Avadi,2695,3,commercial,1907,1379,20511990
+Kotturpuram,2102,3,residential,972,254,48737240
+Ambattur,2407,5,residential,1890,732,22289220
+Vadapalani,866,1,commercial,1027,550,14798650
+Thoraipakkam,1597,5,commercial,1828,782,22186820
+Saidapet,2248,2,commercial,1678,896,33900260
+Alandur,1923,5,residential,649,1276,27588510
+Karapakkam,2617,4,commercial,1478,1488,31870580
+T Nagar,886,3,commercial,1805,1457,22451470
+OMR,2750,1,residential,964,1930,33024600
+Sholinganallur,2413,2,commercial,1780,1317,31527320
+Guindy,1659,5,residential,908,333,27235280
+Purasawalkam,1222,3,residential,1655,677,21114170
+Kolathur,601,5,commercial,1962,646,6636060
+Royapettah,1142,4,residential,1659,1405,23300850
+Karapakkam,1613,3,commercial,479,375,19767050
+Thoraipakkam,1673,5,commercial,290,1601,23256960
+Medavakkam,670,1,commercial,465,481,6807510
+Perambur,2739,3,commercial,1145,1056,30479510
+Royapettah,2421,1,commercial,220,80,48555800
+T Nagar,1195,1,commercial,1688,1261,29890160
+Adyar,745,1,commercial,1171,1871,16406610
+Nungambakkam,757,2,residential,1350,583,19891180
+Kolathur,1116,2,residential,518,629,11408940
+Tambaram,1468,3,residential,518,1663,13569580
+Pallavaram,2560,3,residential,119,1483,25984730
+Kotturpuram,1165,2,commercial,1494,832,26987020
+Ambattur,1406,3,commercial,285,155,13083550
+Tondiarpet,1484,3,residential,1832,1056,14414160
+Red Hills,692,5,commercial,702,326,5545860
+Avadi,2389,5,commercial,1414,1071,18553960
+Avadi,1385,5,residential,1879,189,11035990
+Porur,1218,2,residential,258,1343,14849380
+Velachery,2042,4,commercial,1378,943,31123380
+Thoraipakkam,1690,5,residential,741,458,23509630
+Velachery,2704,4,commercial,878,1754,41045940
+ECR,2374,5,residential,714,632,38673020
+Vadapalani,1485,2,commercial,845,769,25471990
+Karapakkam,1129,5,residential,1680,1380,14158800
+Pallavaram,2770,2,residential,821,328,27945830
+Besant Nagar,2687,4,commercial,710,1220,70377700
+Nungambakkam,1644,5,residential,933,554,43425190
+Madipakkam,1177,2,commercial,505,738,12603730
+Pammal,2556,4,residential,1773,557,22215070
+Tondiarpet,710,2,residential,197,1455,6976950
+Kodambakkam,2242,2,commercial,825,1515,40554150
+Madhavaram,1641,3,commercial,293,1115,14339250
+Tondiarpet,2116,5,residential,1217,367,20776470
+Besant Nagar,1537,4,commercial,695,1147,40481370
+Mylapore,1651,2,residential,176,1231,39865960
+Perungudi,2360,4,residential,972,359,33577040
+Tambaram,2423,4,residential,493,1621,22317510
+Perungudi,2813,2,commercial,400,1474,39603040
+Keelkattalai,2357,4,commercial,412,1962,22892420
+Avadi,2199,5,residential,840,130,17195300
+Thiruvanmiyur,1340,1,residential,1849,113,30873030
+Medavakkam,1751,2,residential,52,291,17795760
+Pallavaram,1682,5,residential,463,343,17533130
+Red Hills,1710,3,commercial,244,999,12367840
+Mylapore,729,1,residential,1695,1965,17482650
+Keelkattalai,624,4,residential,746,992,6451020
+Villivakkam,2660,2,residential,1408,547,28137720
+Madhavaram,1729,5,commercial,822,1265,15354800
+Pallavaram,2365,3,commercial,156,1102,24048120
+Alandur,1576,3,commercial,860,1501,22410960
+Tambaram,2016,5,residential,1515,161,18811810
+Ashok Nagar,1117,4,commercial,1421,1411,20578510
+Velachery,1175,1,commercial,1421,1962,17625470
+Purasawalkam,2621,2,commercial,1869,1774,44692590
+Sholinganallur,2056,4,commercial,1457,860,27220750
+Kotturpuram,1883,3,commercial,54,1011,43715860
+Triplicane,2894,2,commercial,704,870,52322000
+KK Nagar,1616,5,commercial,1655,273,28128330
+Alandur,1278,2,commercial,1603,1619,18047090
+Thoraipakkam,1417,2,residential,680,710,19367100
+Besant Nagar,2487,4,commercial,1507,825,65153650
+Chromepet,2232,3,residential,1396,346,21570360
+Besant Nagar,2255,5,residential,860,1533,59275680
+Avadi,2281,4,residential,200,701,17669460
+Triplicane,1044,3,commercial,829,1475,19141550
+Avadi,1172,3,commercial,1994,1045,9098500
+Madipakkam,1537,4,residential,1360,1618,16605780
+Anna Nagar,678,4,residential,315,1924,14745290
+Adyar,2545,1,residential,973,1347,56037470
+Perungudi,666,2,commercial,668,513,9570080
+Thiruvanmiyur,1522,5,commercial,1170,1957,35619220
+Mogappair,2271,2,commercial,1762,1597,30806520
+Medavakkam,2204,5,residential,1490,493,22695780
+Karapakkam,1096,2,commercial,1382,957,13344620
+Kotturpuram,2080,4,residential,1310,1270,48323700
+Purasawalkam,646,5,commercial,566,1316,11651060
+Perambur,1427,5,commercial,301,1590,16368350
+Perambur,1850,4,commercial,527,161,20917210
+Kodambakkam,1861,4,commercial,1626,859,33982340
+Saidapet,1168,4,residential,655,763,18056730
+Tambaram,1418,1,commercial,1341,1077,12801870
+Saidapet,2526,1,commercial,1092,1025,37944400
+Kotturpuram,2198,5,residential,876,382,51244920
+OMR,2887,3,residential,63,1375,35035850
+Saidapet,846,4,commercial,1535,1324,13160290
+Mogappair,1030,4,residential,1425,1676,14366710
+Tambaram,909,4,residential,882,227,8727820
+Mylapore,921,1,residential,1250,1906,22115260
+Ambattur,1414,5,residential,1319,1167,13363370
+Thiruvanmiyur,2057,3,commercial,427,1319,47686890
+ECR,2083,2,commercial,271,446,33596610
+Chromepet,1347,2,commercial,299,977,13042470
+Keelkattalai,2185,3,residential,1659,1590,21060950
+Mylapore,2814,1,commercial,769,1786,67576110
+Alandur,2674,5,commercial,1764,621,38072960
+Kilpauk,1476,1,commercial,1892,1546,30989560
+Medavakkam,2058,3,commercial,1078,423,20959180
+Thoraipakkam,1570,4,residential,57,1899,21716190
+Villivakkam,1659,1,commercial,1993,1058,17427530
+Pallikaranai,1496,4,residential,647,528,17002530
+Villivakkam,985,2,commercial,1024,1387,10535820
+Kotturpuram,2675,5,commercial,1081,1837,62147470
+Villivakkam,659,2,residential,225,1485,7148850
+Keelkattalai,2922,5,residential,1551,765,28400850
+Nungambakkam,2507,4,residential,592,1935,65675000
+Ambattur,2871,5,residential,813,1784,26476990
+Thiruvanmiyur,2005,5,residential,1272,1751,46731360
+Tondiarpet,2781,3,commercial,794,1252,26779720
+Madipakkam,756,4,commercial,1604,557,8435520
+Keelkattalai,908,5,commercial,1540,668,9272280
+OMR,2706,5,commercial,878,518,33157380
+Vadapalani,948,3,residential,861,1225,16473950
+Avadi,682,5,residential,497,1777,5769070
+Chromepet,967,2,residential,608,1838,9382580
+Chromepet,2843,5,commercial,639,933,27689230
+Guindy,2971,5,residential,234,726,48245260
+Kilpauk,2646,5,residential,1297,979,56211990
+KK Nagar,1548,3,commercial,1608,1923,26608680
+Thoraipakkam,1692,5,commercial,1506,1559,23454340
+Thoraipakkam,915,5,commercial,753,192,13057170
+Chromepet,845,5,residential,515,711,8723310
+Perambur,2746,2,residential,1246,1181,30396460
+Keelkattalai,2954,1,residential,610,1970,28103700
+OMR,2984,5,residential,415,2000,36457250
+Kodambakkam,885,1,commercial,1771,1879,15916290
+Mogappair,944,3,residential,1932,1031,13056160
+Guindy,691,4,commercial,1198,1893,11520380
+Thiruvanmiyur,2476,1,residential,999,1251,56998010
+Triplicane,1959,4,residential,1817,295,35759350
+Adyar,1624,2,commercial,1999,1910,35851650
+KK Nagar,1227,3,commercial,828,633,21242280
+Alandur,1940,3,commercial,247,1271,27546810
+Madhavaram,2710,4,commercial,1400,137,23559520
+Saidapet,2716,5,residential,1232,149,41422440
+Mogappair,2004,5,residential,1902,1856,27634660
+KK Nagar,2909,1,residential,938,861,49521660
+Kolathur,828,3,commercial,985,754,8650590
+Thiruvanmiyur,1570,3,residential,438,287,36526620
+Saidapet,681,5,commercial,553,327,10924270
+Kilpauk,2902,5,commercial,1289,1907,61551270
+Kilpauk,1687,3,residential,1608,789,35765040
+Vadapalani,715,4,commercial,1455,1476,12623210
+Thoraipakkam,1206,5,commercial,933,1871,16909510
+Vadapalani,1289,5,commercial,1303,1615,22533250
+Anna Nagar,2100,2,commercial,1621,1151,44272910
+Kilpauk,1601,4,residential,1071,631,34142210
+Adyar,2226,3,residential,861,293,49367230
+Medavakkam,1747,1,residential,1968,1973,17442680
+Royapettah,2301,2,commercial,1953,134,46216990
+Ambattur,2725,2,residential,253,1095,24768550
+Red Hills,1788,1,commercial,1860,1750,12503000
+T Nagar,1138,5,residential,684,821,29132960
+Kodambakkam,1768,5,commercial,755,462,32517770
+Sholinganallur,2836,5,commercial,775,1248,37529330
+Kolathur,2754,4,residential,1860,1199,27999040
+KK Nagar,2620,3,residential,860,180,44939800
+Royapettah,1434,4,commercial,670,572,29223620
+Egmore,2190,2,commercial,1308,557,50582320
+Pallavaram,1969,3,residential,1949,1221,19993710
+Royapettah,1966,3,residential,1538,365,39678500
+Vadapalani,2336,4,commercial,1684,888,40192280
+Sholinganallur,2484,1,commercial,563,199,32405890
+Pammal,1529,2,commercial,1983,801,13165310
+Tondiarpet,1778,2,commercial,1803,1354,17046690
+Royapettah,2020,5,commercial,1991,637,41024970
+Avadi,2590,5,commercial,307,333,20146330
+Triplicane,823,5,commercial,1529,1656,15421310
+Anna Nagar,730,1,commercial,1586,1884,15325340
+Tambaram,1462,1,residential,57,636,13279710
+Anna Nagar,1081,3,residential,1303,595,23062050
+Alandur,1966,4,residential,131,1385,28062050
+Tambaram,2945,4,commercial,350,535,27066100
+T Nagar,2343,2,commercial,353,207,58849070
+Red Hills,701,1,residential,1865,207,4955470
+Nungambakkam,2645,1,commercial,1938,849,68789140
+Tambaram,2810,3,residential,1929,328,25630430
+Velachery,607,2,commercial,1597,1275,9274150
+Madipakkam,2414,5,commercial,1286,1012,25992220
+Purasawalkam,731,1,residential,1361,1409,12452590
+Medavakkam,712,3,residential,1698,1518,7424380
+Sholinganallur,2086,2,commercial,98,821,27380260
+Madipakkam,2496,1,residential,188,418,26331880
+OMR,1479,3,residential,349,86,18177110
+Ambattur,2739,5,commercial,514,413,25358780
+Velachery,1426,2,commercial,441,1818,21595230
+Perambur,2581,2,residential,344,288,28662280
+Saidapet,1693,2,commercial,1506,298,25607780
+T Nagar,929,3,commercial,204,672,23637920
+Ashok Nagar,1052,3,commercial,938,1673,19272180
+Madipakkam,2815,5,commercial,1413,149,30230890
+Egmore,1679,1,residential,831,1922,38648570
+Chromepet,2909,3,commercial,263,1138,28026830
+Keelkattalai,2167,4,commercial,1202,1154,21080240
+Guindy,1887,2,residential,1470,398,30402580
+Alandur,2749,2,commercial,934,1402,38683220
+Vadapalani,1668,3,commercial,1476,671,28705360
+Madipakkam,1650,3,residential,297,1344,17706390
+Kotturpuram,2060,2,commercial,1054,1850,47553300
+Sholinganallur,2397,2,commercial,1191,1446,31343610
+Alandur,2931,4,residential,138,1718,41558380
+Saidapet,1416,4,residential,1998,1073,21697180
+Pallikaranai,2764,4,commercial,1622,1858,30848580
+Kodambakkam,2259,2,commercial,1186,1590,40839100
+Madhavaram,716,5,commercial,1883,144,6736090
+Besant Nagar,2301,4,commercial,465,468,60384030
+Mylapore,914,2,commercial,246,1385,22168300
+Thoraipakkam,961,4,residential,1126,496,13497360
+Thoraipakkam,992,5,commercial,1363,1250,14023850
+Pallavaram,2668,4,commercial,1221,964,27180390
+Vadapalani,2448,2,residential,294,306,41889060
+Perambur,1786,3,residential,1261,1465,19974350
+Avadi,1761,5,residential,1757,829,13836490
+Vadapalani,1116,3,residential,1517,821,19313310
+Madhavaram,1068,3,commercial,1517,1165,9405550
+Villivakkam,891,2,commercial,1615,1396,9518910
+KK Nagar,1982,2,residential,153,87,33982870
+Porur,1739,2,commercial,540,399,21125040
+Adyar,1599,2,commercial,728,851,35407560
+KK Nagar,1050,2,commercial,567,1362,18067170
+Egmore,1584,2,residential,752,901,36658360
+Thoraipakkam,1364,4,commercial,1560,50,18934000
+Pammal,2244,2,residential,225,711,19334310
+Kotturpuram,2875,1,commercial,1263,640,66186250
+Pallikaranai,2166,3,commercial,1835,648,24158330
+Mylapore,1430,2,commercial,56,1520,34556400
+Anna Nagar,961,1,commercial,1155,1734,20203890
+Mogappair,2390,2,residential,1120,415,32492400
+T Nagar,2299,1,commercial,1969,1021,57485710
+Velachery,933,1,residential,1952,1403,13991280
+Guindy,2829,2,commercial,152,1740,45486800
+ECR,2214,3,residential,1870,854,35746340
+Royapettah,782,4,residential,481,1483,16156630
+Purasawalkam,1722,4,residential,1014,1713,29754780
+Ashok Nagar,1878,4,commercial,1124,306,34335560
+Triplicane,2165,1,residential,904,1507,39014520
+Alandur,604,5,residential,1254,1010,9102900
+KK Nagar,2893,4,commercial,462,832,49724620
+Ashok Nagar,1142,5,residential,876,446,21244360
+Alandur,944,2,residential,762,331,13464660
+Avadi,2483,3,residential,1906,57,18974920
+Chromepet,2820,2,residential,903,360,27030450
+Tondiarpet,644,5,residential,1861,618,6750230
+Ambattur,2625,1,commercial,1546,89,23694140
+T Nagar,951,2,residential,1168,1178,23969480
+Besant Nagar,1895,3,residential,239,1953,49629930
+Thiruvanmiyur,1441,2,residential,1090,360,33374100
+Adyar,800,1,residential,1511,793,17642730
+T Nagar,1875,2,residential,306,1491,47100060
+Tambaram,1860,5,residential,912,1105,17400200
+Madipakkam,630,5,commercial,1493,226,7281310
+Madipakkam,2677,2,commercial,143,1926,28324310
+Pammal,2373,4,residential,623,287,20727870
+Pallikaranai,1650,3,commercial,425,815,18546150
+Royapettah,2390,5,residential,1850,414,48440940
+Mogappair,1958,1,residential,561,978,26515830
+Sholinganallur,2511,2,commercial,147,589,32912090
+Kotturpuram,1383,2,commercial,909,969,32024790
+Sholinganallur,792,2,commercial,483,752,10541770
+KK Nagar,2072,3,residential,378,1070,35612300
+Porur,1670,2,residential,1534,1653,20197180
+Royapettah,2538,1,commercial,52,1576,50844360
+Avadi,1710,3,commercial,1533,416,13181710
+KK Nagar,2897,2,commercial,1034,1325,49444300
+Red Hills,1833,4,residential,1154,122,13368420
+Madipakkam,1835,5,commercial,392,1594,19934140
+Purasawalkam,1979,2,residential,1975,962,33805770
+Kolathur,1981,1,residential,391,1198,19892530
+Perungudi,1255,1,commercial,164,196,17703960
+Tondiarpet,2825,4,residential,1646,977,27316120
+Sholinganallur,2900,5,commercial,212,484,38420040
+Adyar,1969,2,commercial,1187,1844,43484890
+Mylapore,678,3,commercial,1319,1604,16591890
+Guindy,2232,4,residential,156,97,36300320
+OMR,1088,1,residential,1267,745,13112850
+Ambattur,1442,3,commercial,1863,1389,13279290
+Medavakkam,2104,4,commercial,1043,959,21549490
+Royapettah,1642,5,commercial,1073,1383,33481030
+Pallavaram,2516,5,commercial,303,1603,25830730
+OMR,1536,5,commercial,182,764,19142340
+Kodambakkam,2245,1,commercial,365,1998,40461830
+Madipakkam,1211,1,residential,949,186,12810610
+Kolathur,1976,5,commercial,1078,1225,20407100
+OMR,2572,1,commercial,364,1367,30941120
+Purasawalkam,652,2,residential,544,236,11347360
+Egmore,2221,3,commercial,173,1337,51470870
+Thiruvanmiyur,645,1,commercial,1245,714,14894190
+Anna Nagar,2959,4,residential,1843,1510,62586450
+Royapettah,1241,2,residential,1932,886,24987960
+Anna Nagar,703,5,residential,1887,1029,15377490
+Triplicane,953,2,commercial,710,1687,17351020
+Royapettah,1755,4,residential,755,425,35645250
+Perungudi,2082,4,commercial,1963,1273,29598930
+Red Hills,752,1,commercial,1854,1177,5274220
+Perambur,2125,2,residential,1644,1758,23522480
+Medavakkam,1882,3,residential,139,278,19251930
+Mylapore,2140,4,residential,1553,1865,51807750
+Thoraipakkam,1759,2,residential,282,88,24028880
+Kodambakkam,2438,2,commercial,1460,516,44090360
+Red Hills,1799,3,residential,1236,774,12950240
+Saidapet,1987,5,commercial,1640,426,30455960
+Ambattur,2233,3,residential,519,545,20499250
+Tambaram,2804,2,residential,1431,1150,25418450
+Royapettah,2779,5,commercial,1038,1961,56199660
+Thiruvanmiyur,2649,4,commercial,869,1014,61442990
+Kolathur,2405,3,commercial,1329,1689,24365990
+Purasawalkam,2854,3,residential,230,1461,48898060
+Saidapet,2177,3,commercial,102,1409,33043540
+Thiruvanmiyur,1222,4,commercial,322,472,28671020
+Tondiarpet,929,4,residential,611,1201,9346910
+Kolathur,1890,2,commercial,1735,413,19096730
+Alandur,1678,4,commercial,454,145,24063500
+Egmore,2030,5,commercial,138,384,47417740
+Alandur,1130,1,residential,1862,517,15856220
+Perambur,3000,2,commercial,1006,700,33221700
+Madipakkam,943,2,commercial,994,50,10149800
+Mylapore,1901,3,residential,1130,1959,45939140
+Pallikaranai,686,4,commercial,835,329,8091090
+Tondiarpet,648,1,residential,1989,775,6175550
+Royapettah,2427,3,commercial,1536,50,48911200
+Mylapore,998,3,residential,325,741,24356110
+Guindy,1177,3,commercial,1115,1994,19146490
+Kotturpuram,2406,5,commercial,568,639,56034040
+Tambaram,2305,4,commercial,1636,1255,21213000
+Alandur,614,1,residential,864,333,8689480
+Red Hills,1735,5,commercial,1478,1790,12749500
+Mylapore,1623,5,residential,457,184,39671790
+Thiruvanmiyur,2484,2,residential,203,1239,57372290
+Alandur,2013,3,commercial,127,379,28610490
+Thiruvanmiyur,2903,4,residential,1780,223,67271080
+Purasawalkam,1882,3,residential,137,403,32421030
+Pammal,1662,4,residential,559,1582,14635770
+Alandur,1097,3,residential,265,62,15792270
+Triplicane,1543,3,commercial,1515,769,28117490
+Kilpauk,1591,3,residential,1583,526,33760810
+Porur,2614,2,commercial,1983,387,31553370
+Besant Nagar,2591,1,commercial,1410,322,67432620
+Tambaram,1835,2,residential,1899,1997,16640170
+Villivakkam,1447,4,residential,472,1379,15714740
+Perambur,1059,4,commercial,802,1484,12149540
+Pallavaram,1024,4,commercial,132,899,10797440
+Alandur,2079,2,residential,1052,586,29329960
+T Nagar,754,3,commercial,1289,1945,19157750
+Vadapalani,1263,1,residential,179,1227,21562970
+Porur,801,3,residential,743,1590,9961250
+Medavakkam,2162,4,commercial,630,394,22172740
+Kodambakkam,1358,1,residential,759,907,24519770
+Mylapore,2462,2,residential,1871,1437,59236970
+Tondiarpet,1243,1,residential,1376,1943,11811980
+Kolathur,1788,3,residential,459,770,18276250
+Tondiarpet,1680,4,commercial,1947,324,16449690
+Pammal,748,5,residential,1669,1608,6960230
+Besant Nagar,2612,5,commercial,55,525,68638250
+Ashok Nagar,2671,1,commercial,463,576,48181810
+Kilpauk,2615,3,commercial,107,1343,55305930
+Madhavaram,2203,3,commercial,1743,847,19054470
+Pammal,933,2,residential,769,1322,8139170
+OMR,2794,1,residential,943,1067,33588170
+Madhavaram,1640,2,commercial,1555,1609,14097890
+Keelkattalai,1826,5,residential,675,216,18054610
+Kodambakkam,1330,2,residential,1420,1972,24090120
+Anna Nagar,1292,2,residential,1075,341,27364610
+Kotturpuram,1612,1,commercial,1919,348,37116130
+Kilpauk,1065,4,commercial,588,1144,22889840
+Besant Nagar,2807,1,commercial,1866,62,73036220
+Egmore,1020,2,residential,1182,587,23677420
+Perambur,1236,1,residential,1133,1940,13611750
+Perungudi,1484,2,commercial,401,1930,20978750
+Adyar,1104,2,commercial,1384,149,24512840
+Medavakkam,1999,1,residential,123,719,20105090
+Triplicane,601,2,residential,238,1776,11035060
+Madhavaram,776,4,residential,1625,913,7078230
+OMR,1732,4,commercial,1696,1506,21238960
+Kotturpuram,2617,2,residential,1317,1235,60375750
+Saidapet,1107,5,commercial,749,656,17291310
+Ashok Nagar,2825,4,commercial,696,1950,51337200
+Pallikaranai,1880,2,commercial,1147,420,20905850
+Kilpauk,2887,3,residential,1778,335,60974700
+Red Hills,1529,4,residential,1654,450,11202300
+Madhavaram,1288,5,residential,1636,779,11585040
+Pallavaram,1380,3,residential,1012,789,14167840
+Ambattur,2253,3,residential,1420,587,20632520
+Pallikaranai,1600,5,residential,1419,269,18268290
+Chromepet,1157,3,residential,1376,1096,11328860
+Kodambakkam,1462,1,residential,1597,175,26379150
+Purasawalkam,1870,2,commercial,281,1198,32028030
+Thiruvanmiyur,2328,3,residential,1705,1102,53864670
+Pallikaranai,2785,3,commercial,957,1691,30969510
+Triplicane,907,3,commercial,1970,372,16662620
+Pallikaranai,1252,3,commercial,201,1171,14165110
+Besant Nagar,1000,3,commercial,826,1797,26336820
+Sholinganallur,1409,4,residential,287,1377,18847570
+Red Hills,2038,1,commercial,1950,1925,14241500
+Saidapet,1531,1,commercial,153,429,23090190
+Anna Nagar,1834,5,commercial,1555,1849,39112290
+Kilpauk,1049,5,commercial,972,1731,22661160
+Karapakkam,1501,5,residential,118,452,18738020
+Vadapalani,1964,2,residential,428,1804,33594440
+Medavakkam,2610,3,residential,1709,1561,26402110
+Perungudi,2840,5,commercial,1315,1033,40402930
+Vadapalani,1683,5,commercial,1862,1640,29202300
+Madipakkam,2212,5,commercial,442,1032,23912620
+Villivakkam,2206,4,commercial,879,232,23709770
+Pallikaranai,1673,1,commercial,1357,1447,18427270
+Chromepet,1199,3,residential,1938,1822,11670720
+Ambattur,2171,2,residential,1411,1461,19710010
+Vadapalani,2641,4,commercial,1217,816,45403510
+Saidapet,1828,2,residential,1158,1533,27600780
+Ashok Nagar,1357,5,residential,1501,877,25065870
+Royapettah,1675,3,commercial,1325,260,33873350
+Triplicane,601,1,residential,568,253,10929480
+Alandur,1962,1,residential,1555,962,27501770
+Mogappair,1211,5,residential,570,1305,17017800
+Ashok Nagar,2147,2,commercial,1392,1342,38822720
+Purasawalkam,2064,4,commercial,1364,1590,35556200
+Alandur,1240,4,commercial,1190,1980,17821300
+Adyar,822,3,commercial,116,347,18514320
+Pallavaram,1422,2,commercial,1964,841,14388160
+Kilpauk,2716,5,residential,1192,705,57698200
+Thiruvanmiyur,1596,1,residential,194,751,36818260
+Alandur,1618,5,residential,1255,1306,23287010
+Perambur,1822,2,residential,1659,1053,20216930
+Saidapet,873,2,commercial,1511,1882,13244170
+Thoraipakkam,2893,5,commercial,1867,613,39687630
+Thiruvanmiyur,1452,1,residential,1018,929,33457940
+Guindy,1053,2,commercial,258,116,17130460
+Mogappair,1715,1,residential,336,651,23259660
+Velachery,2239,4,commercial,1063,1993,34052130
+Adyar,2663,1,residential,134,906,58693060
+Alandur,1992,4,residential,822,258,28436580
+Velachery,1153,1,commercial,1288,538,17359080
+Purasawalkam,2562,1,residential,821,89,43659390
+Anna Nagar,2708,4,commercial,1674,1741,57314660
+Kotturpuram,1924,2,residential,90,711,44519060
+Perambur,1357,4,residential,1956,402,15413120
+Karapakkam,769,1,commercial,1721,340,9278350
+Egmore,911,4,commercial,1084,92,21495120
+Avadi,1972,2,commercial,368,884,15036240
+Pallikaranai,1088,2,residential,1220,1225,12158000
+Medavakkam,1361,5,residential,1087,291,14294010
+Thoraipakkam,1631,3,commercial,1506,1186,22345760
+Chromepet,2677,3,commercial,1797,562,25769170
+Alandur,1379,4,residential,1257,1537,19781670
+Keelkattalai,1880,3,commercial,1102,1373,18199980
+ECR,2224,1,residential,263,1792,35649170
+Red Hills,1399,3,commercial,1270,967,10140820
+Chromepet,943,4,commercial,868,1446,9457260
+Madipakkam,1047,4,commercial,1666,161,11503760
+Velachery,2997,3,residential,1582,727,45296820
+Madhavaram,2200,1,residential,1582,1933,18693580
+T Nagar,1244,4,commercial,615,760,31638850
+Thoraipakkam,1792,1,residential,1934,1174,24198340
+Sholinganallur,1297,4,residential,1902,1951,17287860
+Madipakkam,1463,3,commercial,1222,1681,15683160
+Guindy,1781,1,residential,672,1128,28567280
+T Nagar,2790,3,commercial,1898,1165,70058500
+Besant Nagar,654,5,commercial,1089,1035,17658150
+ECR,942,1,residential,1679,1100,15094050
+Anna Nagar,683,3,commercial,1437,317,14708470
+Ambattur,1218,1,residential,820,273,11060080
+Madipakkam,2393,4,commercial,296,994,25671940
+Kodambakkam,2538,3,residential,1506,1046,46016860
+Alandur,2646,1,commercial,846,1212,37103220
+Karapakkam,2013,2,commercial,917,1151,24364110
+Egmore,2897,3,commercial,357,1169,67016390
+Madhavaram,1987,4,residential,1880,1726,17326460
+Keelkattalai,1383,4,residential,230,916,13690360
+Royapettah,1593,3,residential,1443,75,32234850
+Madipakkam,2421,4,commercial,229,795,25977250
+Perambur,2692,5,residential,1408,910,30255200
+Thoraipakkam,2886,1,residential,948,650,39037600
+Besant Nagar,2835,2,commercial,1305,1343,73891030
+Porur,728,3,residential,476,688,9134680
+Avadi,1790,1,residential,710,472,13520620
+Anna Nagar,1305,5,residential,1590,1663,28008980
+Royapettah,1246,4,commercial,487,446,25477810
+Perungudi,687,1,residential,1169,176,9702510
+Ashok Nagar,694,4,residential,440,1796,12998160
+Alandur,2812,3,commercial,443,1337,39742370
+Pallikaranai,744,5,commercial,143,499,8906890
+Kolathur,1335,1,residential,376,1613,13416680
+Royapettah,2292,5,commercial,1200,1755,46459800
+Velachery,771,5,commercial,733,432,12261070
+Tondiarpet,2150,5,residential,1655,617,21067570
+Anna Nagar,1974,3,residential,1673,444,41802590
+Avadi,1971,1,commercial,992,1869,14808140
+Alandur,2560,4,residential,591,306,36398210
+T Nagar,2110,4,commercial,214,334,53325940
+Kotturpuram,1628,2,commercial,594,876,37679260
+Kolathur,918,4,residential,489,1511,9695110
+Avadi,1476,1,commercial,444,1167,11151120
+Chromepet,776,1,commercial,1231,240,7450850
+Ashok Nagar,1633,1,residential,559,550,29494050
+Kilpauk,751,3,residential,1438,78,16145980
+Anna Nagar,2130,2,commercial,1097,1671,44908310
+Ashok Nagar,2733,2,commercial,1037,657,49415870
+Kolathur,2100,1,residential,522,1574,21060940
+Chromepet,1191,4,commercial,379,872,11860670
+Medavakkam,2792,2,residential,315,608,28179930
+Guindy,2530,3,residential,1237,92,40864470
+Sholinganallur,2868,5,residential,1065,1529,37919590
+Pallikaranai,2866,2,residential,1572,597,31723520
+Royapettah,1834,4,commercial,371,1048,37219530
+Alandur,2119,4,commercial,164,559,30235440
+Ashok Nagar,1316,4,residential,1469,412,24198070
+Alandur,2718,2,residential,1317,413,38269630
+Sholinganallur,2748,2,commercial,403,102,35999770
+Kotturpuram,2396,5,commercial,824,786,55785360
+Purasawalkam,1970,4,commercial,219,460,34060650
+Mogappair,1745,5,commercial,287,414,24276590
+Adyar,1973,5,residential,73,1562,44089870
+Medavakkam,1011,2,residential,454,1671,10320460
+Perungudi,2028,1,commercial,1340,269,28464240
+Ambattur,1374,5,commercial,1877,1687,12954670
+Tambaram,2449,2,residential,1899,1939,22168490
+Pallikaranai,1593,3,residential,823,1594,17868090
+Thoraipakkam,1284,2,commercial,1350,826,17533460
+Kotturpuram,2071,4,commercial,1884,783,48107480
+Anna Nagar,1198,2,commercial,550,346,25416660
+ECR,1041,5,commercial,1105,1473,17291830
+Madhavaram,2795,3,residential,1316,1036,24100260
+Madipakkam,2446,3,commercial,1857,807,26007870
+Perambur,1059,4,commercial,1049,1164,12149990
+Pallavaram,2111,3,residential,181,633,21525630
+Alandur,1692,2,residential,269,1943,23896830
+Ambattur,2731,1,residential,766,406,24674460
+Madipakkam,802,2,commercial,239,54,8706890
+Tambaram,2759,3,commercial,1827,1554,25127490
+Ashok Nagar,832,2,commercial,1428,174,15197640
+Pallikaranai,2575,1,residential,1934,458,28359980
+Pallikaranai,2726,4,residential,528,1465,30501000
+T Nagar,1055,2,commercial,1390,435,26588100
+Villivakkam,2967,1,residential,376,182,31277420
+Mogappair,2899,4,commercial,1754,1230,39599600
+Tondiarpet,2491,1,commercial,118,1955,23730400
+Royapettah,1029,3,residential,555,230,20993050
+Tondiarpet,1135,4,residential,1974,874,11248840
+Karapakkam,924,1,residential,892,1556,11131160
+Karapakkam,1969,5,residential,597,424,24331190
+Saidapet,2586,4,residential,1695,1364,39250690
+Kotturpuram,1569,4,commercial,798,1400,36591100
+Kodambakkam,2554,2,commercial,471,1933,46171130
+Madipakkam,2978,1,commercial,283,1626,31339810
+Avadi,825,2,residential,312,990,6432300
+Kotturpuram,2455,2,commercial,1905,437,56652270
+Mylapore,1968,2,commercial,1850,538,47417980
+Besant Nagar,2801,1,residential,1067,1103,72878530
+Ashok Nagar,1494,3,commercial,1683,553,27235730
+ECR,2016,1,commercial,758,502,32348020
+Kolathur,2130,1,commercial,1170,1756,21321260
+Karapakkam,2001,1,commercial,1329,1216,24046910
+Ashok Nagar,2125,4,commercial,348,1341,38778960
+Anna Nagar,837,1,commercial,1857,914,17597590
+Anna Nagar,1312,3,residential,1966,270,27892900
+Medavakkam,1954,3,residential,1217,1463,19870630
+T Nagar,1245,4,commercial,1593,522,31624470
+OMR,2681,1,commercial,1702,724,32207940
+Medavakkam,2390,2,commercial,611,1377,24114370
+Nungambakkam,2317,2,residential,1899,956,60408810
+Kolathur,1609,2,residential,587,1439,16303090
+Sholinganallur,2240,4,residential,178,200,29703100
+Kodambakkam,2362,2,commercial,1788,225,42717600
+Kolathur,2057,1,commercial,1364,1091,20608160
+Pammal,1960,4,residential,450,1785,17166100
+Kolathur,2219,4,residential,295,1878,22700130
+Ambattur,1526,5,commercial,1500,373,14394080
+Thiruvanmiyur,2872,4,residential,174,1194,66599540
+Porur,633,2,commercial,1927,1768,7728930
+OMR,2953,3,residential,487,457,35843370
+Kolathur,2937,4,residential,549,967,29903870
+Anna Nagar,1803,4,residential,1618,1994,38302340
+Pallikaranai,1158,2,commercial,467,122,13009770
+Guindy,1763,1,residential,227,1524,28285690
+Madhavaram,869,2,commercial,1641,1056,7562210
+Mylapore,2579,3,commercial,1224,1716,62216160
+Thiruvanmiyur,615,1,commercial,940,1684,14180640
+Villivakkam,1730,1,residential,845,1115,18228150
+Egmore,669,3,commercial,1704,794,15720040
+ECR,1944,4,commercial,246,1860,31617300
+Alandur,2237,4,commercial,1644,193,31828080
+Vadapalani,1399,5,residential,1717,648,24421230
+Saidapet,894,3,residential,1617,63,13776630
+Porur,1335,5,commercial,489,1717,16676870
+Triplicane,1362,5,commercial,1499,1052,25148970
+Avadi,2992,4,residential,1337,475,22954150
+Madipakkam,2366,1,residential,389,1053,24931430
+Adyar,683,3,residential,1845,1092,15340070
+Mylapore,2848,3,residential,1080,1650,68682000
+Tondiarpet,1857,4,residential,474,530,18196600
+Kolathur,2766,3,commercial,200,899,28064040
+Villivakkam,2979,1,commercial,444,1352,31353220
+Royapettah,2788,3,commercial,374,998,56151380
+Kodambakkam,2322,1,commercial,611,1771,41844610
+Karapakkam,2621,2,commercial,1849,380,31644350
+Tondiarpet,1979,5,residential,203,1002,19500270
+Guindy,1544,5,commercial,765,1487,25356270
+Alandur,1509,2,commercial,1239,1820,21291250
+Thoraipakkam,1908,4,residential,1776,1183,26221880
+ECR,1747,1,commercial,721,1512,28005470
+Perambur,2821,1,residential,786,557,31119420
+Perambur,889,4,residential,1460,614,10281440
+Royapettah,1741,3,commercial,1073,357,35202070
+Perambur,1184,4,residential,1659,1411,13484610
+Madhavaram,1146,4,residential,427,1771,10248810
+T Nagar,1998,1,residential,1483,656,49999610
+Sholinganallur,1822,3,commercial,432,736,24084960
+Tambaram,2823,3,commercial,422,827,25802820
+Vadapalani,1408,5,residential,727,649,24623690
+ECR,2266,5,commercial,1432,50,36932400
+Purasawalkam,2016,3,commercial,750,1883,34609180
+Saidapet,1221,2,commercial,1063,370,18547050
+T Nagar,2850,2,residential,225,1007,71498470
+Anna Nagar,678,3,commercial,262,872,14640020
+Sholinganallur,2410,4,residential,423,1908,31832530
+Mylapore,932,4,residential,673,1672,22867470
+Villivakkam,1487,3,residential,1090,497,15989120
+Madhavaram,1810,4,residential,1755,680,15870050
+Besant Nagar,1411,5,residential,93,1635,37365950
+Velachery,1260,5,residential,1229,250,19578550
+Kolathur,2375,4,commercial,784,1606,24246560
+Karapakkam,2827,2,commercial,1542,1199,34098940
+Madhavaram,2247,5,commercial,474,115,19821200
+Villivakkam,623,5,commercial,314,211,7267360
+Egmore,870,1,commercial,1543,1872,20007970
+Pallavaram,1129,4,commercial,1204,1667,11763120
+Mogappair,1613,1,commercial,244,1360,21858900
+Triplicane,1388,1,commercial,930,706,25059260
+Royapettah,1832,4,residential,1590,1266,37109860
+OMR,963,1,residential,1086,1756,11581460
+KK Nagar,1328,3,commercial,1367,395,22941850
+Sholinganallur,2584,1,commercial,1142,1533,33623580
+Villivakkam,741,2,commercial,1796,1385,7935300
+Kodambakkam,2892,1,residential,626,1563,52112180
+Medavakkam,1354,3,commercial,1333,355,13909150
+Pallikaranai,2265,2,residential,1260,211,25143560
+Alandur,2632,5,residential,1727,1703,37443530
+Tambaram,1153,2,residential,1077,597,10599270
+Porur,1614,1,residential,1044,1598,19401880
+Tambaram,672,3,commercial,1979,1832,6325770
+Keelkattalai,746,3,residential,309,1810,7449150
+Keelkattalai,2515,5,residential,1909,788,24515530
+Royapettah,2329,2,commercial,1710,674,46767540
+Tondiarpet,1677,1,commercial,812,1573,15977980
+Avadi,2166,2,residential,401,1127,16479870
+Keelkattalai,1922,4,residential,647,789,18795090
+Kolathur,2804,5,commercial,1226,1017,28688020
+Keelkattalai,2512,4,commercial,365,1840,24372150
+Pallikaranai,1779,1,residential,1649,701,19608510
+Kodambakkam,2232,2,residential,1024,1379,40369640
+Medavakkam,1228,5,residential,338,514,12992540
+Keelkattalai,2773,4,commercial,614,114,26908240
+ECR,2389,4,commercial,564,1232,38746520
+Kilpauk,748,2,residential,371,424,15972490
+Besant Nagar,1241,3,commercial,982,325,32653900
+Keelkattalai,1987,5,commercial,609,1755,19525850
+Mylapore,2845,2,commercial,303,386,68549410
+Ashok Nagar,2834,4,residential,507,1923,51509730
+Tondiarpet,2047,3,residential,699,452,19843470
+Villivakkam,1544,1,residential,1855,526,16248210
+Chromepet,762,2,residential,409,1097,7474670
+Nungambakkam,1229,2,commercial,1767,1138,32120130
+Anna Nagar,2806,1,residential,1197,1553,58954030
+Perungudi,2946,1,commercial,885,1867,41275070
+Egmore,1742,5,commercial,1416,776,40714160
+Thiruvanmiyur,1748,3,commercial,1227,679,40565490
+Kilpauk,2008,3,residential,569,1426,42532510
+Purasawalkam,2359,5,residential,1382,1692,40716220
+Besant Nagar,757,5,residential,1906,1425,20279700
+Saidapet,1858,5,commercial,190,1251,28560460
+Perambur,2699,2,commercial,1473,1434,29857990
+Saidapet,997,2,commercial,421,751,15203910
+Purasawalkam,2875,5,residential,312,1897,49533520
+Thiruvanmiyur,690,3,residential,981,637,16245470
+Keelkattalai,1637,4,commercial,364,786,16101860
+KK Nagar,2555,3,commercial,1836,1693,43725480
+Sholinganallur,2059,3,residential,62,1985,27134500
+Kotturpuram,776,3,commercial,1579,710,18190650
+Adyar,2482,3,residential,1704,1053,54926680
+Besant Nagar,870,4,commercial,505,886,23159310
+Alandur,1965,4,commercial,1396,494,28020440
+Sholinganallur,2161,5,residential,383,1936,28746410
+Saidapet,977,5,commercial,345,576,15364710
+Villivakkam,1762,5,residential,986,1870,19126900
+Sholinganallur,2134,2,commercial,672,1439,27950840
+Thiruvanmiyur,2780,2,commercial,146,1878,64157580
+Perungudi,2235,2,commercial,1471,1518,31455730
+Thiruvanmiyur,1265,2,commercial,1330,1889,29252940
+Pammal,915,5,residential,140,554,8498340
+Medavakkam,2301,1,residential,440,963,23099480
+Pallikaranai,1123,4,residential,529,1167,12879870
+Perambur,2443,3,commercial,809,1604,27218390
+Guindy,2867,4,residential,96,1470,46408400
+Thoraipakkam,1866,3,commercial,1693,284,25544990
+Alandur,2598,5,residential,397,820,37069350
+Mogappair,1539,2,commercial,1815,102,20981670
+Avadi,2667,5,residential,1832,1940,20583300
+Madhavaram,1658,3,commercial,1395,815,14440650
+Porur,2786,1,residential,1392,628,33487280
+Kilpauk,1573,2,commercial,1420,1060,33219600
+Perambur,1531,4,commercial,1505,394,17349990
+Madipakkam,1484,4,residential,1639,1214,16051490
+Tondiarpet,1342,5,residential,466,488,13456180
+Mogappair,2295,1,commercial,596,1537,31041220
+Madipakkam,1269,3,commercial,1763,1338,13632830
+Royapettah,741,4,commercial,1836,978,15289080
+Kilpauk,2748,1,commercial,1421,225,57777950
+Kotturpuram,2530,1,residential,856,1415,58240600
+Kotturpuram,1864,5,residential,1473,64,43545790
+Tondiarpet,1934,1,commercial,1905,944,18389990
+Purasawalkam,2057,2,residential,1970,1027,35129420
+Velachery,2756,5,commercial,1589,1493,41950830
+Anna Nagar,2682,3,commercial,1377,615,56678550
+Pallavaram,2435,2,commercial,394,1623,24565380
+Kolathur,711,3,commercial,976,1526,7450160
+Avadi,1378,1,commercial,1531,127,10403370
+Saidapet,1069,1,residential,1717,250,16089150
+Madhavaram,765,1,residential,1241,86,6587010
+Kolathur,2535,3,commercial,1829,1779,25637390
+Anna Nagar,2032,1,residential,106,913,42780180
+Karapakkam,2251,2,commercial,1198,59,27249740
+Kodambakkam,849,1,commercial,205,905,15385550
+Tondiarpet,1213,4,residential,1194,1481,12004560
+Nungambakkam,1700,5,residential,1790,503,44840380
+Mogappair,2868,1,residential,1115,313,38799730
+Mylapore,2134,2,residential,1287,994,51411890
+Kolathur,1353,1,commercial,1894,124,13580340
+Madhavaram,704,5,commercial,892,906,6653160
+Karapakkam,760,4,commercial,1071,1806,9594210
+Nungambakkam,2290,5,residential,1198,899,60194140
+Vadapalani,793,3,commercial,331,977,13875370
+Ashok Nagar,1893,4,commercial,118,888,34632580
+Perambur,979,2,commercial,693,246,11024510
+Karapakkam,1912,4,commercial,596,1453,23456080
+Keelkattalai,853,1,commercial,1381,1346,8130610
+Guindy,2585,1,residential,555,633,41456930
+Nungambakkam,2054,5,residential,1439,147,54076170
+KK Nagar,1198,2,residential,663,1812,20560370
+Thoraipakkam,1111,3,residential,1000,668,15371780
+Guindy,2611,3,commercial,1266,345,42148900
+ECR,1710,3,residential,1821,522,27698070
+Ambattur,1811,1,residential,936,1769,16331440
+Thiruvanmiyur,2539,5,residential,652,1388,59058880
+ECR,948,1,residential,155,926,15273210
+Porur,967,5,residential,413,764,12302790
+Thoraipakkam,2719,4,residential,1251,1075,37200950
+Pallikaranai,1882,4,residential,1123,128,21240730
+Madhavaram,2322,1,residential,1806,1108,19752380
+OMR,1507,5,commercial,1373,1478,18706230
+Perambur,2930,4,residential,784,1868,32716080
+KK Nagar,1894,1,residential,498,1024,32282140
+Pallavaram,2498,2,commercial,844,1621,25172960
+Anna Nagar,1354,3,residential,775,959,28806890
+Nungambakkam,1087,3,commercial,1881,151,28611910
+Kodambakkam,952,1,commercial,750,78,17245380
+Triplicane,1983,4,residential,561,322,36253070
+Purasawalkam,2965,2,commercial,1760,339,50603440
+Red Hills,2713,5,residential,847,1664,19632090
+Pammal,1649,3,residential,473,871,14408010
+Thoraipakkam,2970,1,residential,1882,320,40138100
+Ashok Nagar,957,4,residential,412,1705,17737200
+KK Nagar,2218,4,commercial,924,970,38221000
+Egmore,670,4,commercial,320,1874,15919040
+KK Nagar,1938,2,commercial,175,1875,33162250
+Guindy,2798,5,residential,1166,985,45420300
+Chromepet,1239,1,commercial,1714,1010,11794400
+Keelkattalai,1653,2,residential,1027,1437,15894670
+Besant Nagar,2030,5,commercial,413,1903,53433230
+Besant Nagar,2189,3,commercial,1189,1246,57254710
+Perungudi,2760,2,commercial,1683,1200,38807850
+Avadi,2650,1,commercial,1565,1685,19879350
+Villivakkam,2672,1,residential,1001,853,28121830
+Alandur,1894,1,commercial,1230,1540,26542900
+Thiruvanmiyur,1859,4,residential,1479,662,43256570
+OMR,953,5,residential,835,1940,12066650
+Saidapet,1547,5,residential,1444,1468,23824080
+Thoraipakkam,767,4,commercial,69,582,10927770
+Alandur,2552,4,residential,1986,691,36201060
+Besant Nagar,1596,2,residential,1864,1932,41625520
+Velachery,1153,2,residential,1012,201,17536360
+Kodambakkam,1580,1,commercial,737,1955,28474950
+Nungambakkam,997,2,commercial,804,1564,26119240
+Ashok Nagar,1159,1,commercial,838,1502,20910020
+Adyar,2603,4,commercial,1216,1305,57753000
+Thiruvanmiyur,2518,1,commercial,1577,1471,57926310
+Alandur,623,2,commercial,989,1797,8900670
+Vadapalani,2031,1,residential,1980,1705,34509800
+KK Nagar,835,1,commercial,298,164,14323540
+Sholinganallur,849,5,residential,1024,1371,11680960
+Chromepet,1657,5,commercial,1902,1110,16352000
+Thoraipakkam,1567,4,commercial,1980,564,21632940
+OMR,1227,5,commercial,1117,117,15413470
+Ashok Nagar,1785,5,commercial,1538,1674,32736140
+Royapettah,2661,1,commercial,179,335,53347650
+Velachery,2773,5,commercial,1201,1077,42241870
+Kotturpuram,1165,1,residential,244,400,26916800
+Sholinganallur,2775,3,residential,1472,179,36444240
+Anna Nagar,657,4,commercial,654,1964,14285740
+Mogappair,2534,1,commercial,1432,1711,34218960
+Ashok Nagar,2691,5,residential,659,206,49146810
+Villivakkam,2012,3,residential,1094,248,21511380
+Besant Nagar,936,4,residential,1815,1785,24773850
+Saidapet,616,5,residential,155,835,9948850
+Red Hills,2039,3,residential,1714,883,14601980
+Medavakkam,1135,1,commercial,1776,1883,11335880
+Pammal,2833,2,commercial,599,571,24327710
+Adyar,1719,1,commercial,1663,1007,37844570
+Nungambakkam,2305,4,commercial,249,1648,60451630
+Villivakkam,983,1,commercial,1781,1374,10327490
+Triplicane,600,2,residential,1519,427,11006970
+Madipakkam,1591,5,residential,1682,1262,17320920
+Keelkattalai,2503,1,commercial,1986,1623,23764280
+Madhavaram,2486,2,residential,1645,1519,21287990
+Nungambakkam,771,5,residential,1934,715,20670700
+Guindy,2470,1,residential,1952,441,39554760
+Villivakkam,1838,3,residential,1569,825,19637550
+Triplicane,624,4,residential,686,1727,11728620
+Chromepet,967,1,commercial,1951,1433,9181630
+Thiruvanmiyur,2876,3,commercial,146,1225,66541700
+Besant Nagar,2257,4,commercial,1590,127,59197420
+Saidapet,1356,5,commercial,805,1043,21008030
+Thoraipakkam,1806,3,commercial,352,165,24806800
+Velachery,2766,4,residential,984,1586,41977360
+Keelkattalai,647,3,residential,1742,202,6501320
+Mogappair,2011,4,commercial,320,1226,27683460
+KK Nagar,2327,4,residential,664,595,40102000
+Triplicane,1782,1,residential,633,714,32165790
+Anna Nagar,1871,1,commercial,236,1608,39364880
+Tondiarpet,2633,4,commercial,499,1842,25514870
+Avadi,1804,5,residential,543,310,14240450
+Mylapore,1063,5,residential,422,371,26226060
+Pallikaranai,1658,5,residential,1050,987,18896020
+Thoraipakkam,1396,2,commercial,1009,1375,19040550
+Kodambakkam,2864,1,commercial,202,78,51688780
+Purasawalkam,2733,1,residential,1972,259,46502040
+Keelkattalai,1730,3,residential,1002,639,16809340
+Vadapalani,2915,5,residential,1353,933,50200030
+Pammal,1918,1,residential,1570,1507,16314220
+Kilpauk,1640,5,commercial,1849,878,35062430
+Anna Nagar,687,5,residential,772,676,15111360
+Keelkattalai,2114,4,commercial,1599,1364,20548490
+Red Hills,2387,5,residential,725,1416,17366110
+Sholinganallur,2817,3,residential,533,1379,36989190
+Madhavaram,2786,1,commercial,1050,639,23752940
+Triplicane,714,2,residential,361,1661,13067510
+Chromepet,1616,2,residential,651,434,15602090
+Velachery,1974,3,commercial,197,1736,29980710
+Medavakkam,1544,4,residential,1681,1438,15898430
+Avadi,1672,1,residential,442,1645,12602100
+Kodambakkam,1316,5,residential,778,1498,24339180
+Ambattur,2747,1,residential,1138,1710,24747700
+Avadi,1458,3,commercial,1712,519,11278640
+Pammal,851,5,residential,862,355,7926200
+Egmore,621,2,residential,668,764,14519040
+OMR,1645,5,residential,1884,917,20359120
+Villivakkam,2602,1,residential,1427,422,27382770
+Vadapalani,1678,1,residential,1748,1805,28516400
+Kodambakkam,1871,1,commercial,139,1501,33761010
+Avadi,1423,2,residential,374,1855,10879600
+Avadi,651,2,commercial,84,1851,5104260
+Guindy,2411,3,commercial,1301,1930,38883750
+Nungambakkam,1295,1,commercial,1447,305,33735450
+Tondiarpet,2291,2,commercial,81,1309,22008090
+Madhavaram,2663,3,residential,1718,1923,22922680
+Madipakkam,2601,5,commercial,1178,757,27971320
+Thiruvanmiyur,2809,3,residential,634,393,65009580
+Red Hills,2243,5,commercial,576,1027,16381120
+Kolathur,2133,3,residential,1141,1737,21653470
+Purasawalkam,827,5,commercial,936,1941,14684560
+Pallavaram,2628,1,commercial,261,76,26413910
+Pallavaram,1584,2,residential,824,1386,16043360
+Guindy,718,5,residential,194,1953,12150180
+Besant Nagar,1762,1,residential,380,1555,45880800
+Nungambakkam,1336,5,commercial,1869,371,35377710
+T Nagar,1531,5,commercial,393,1349,38951390
+Royapettah,709,3,residential,1747,1587,14479170
+Kodambakkam,624,5,commercial,303,72,11963970
+Pallikaranai,2333,2,residential,775,1157,25877970
+ECR,920,4,commercial,461,1467,15238270
+Nungambakkam,2251,3,commercial,1106,1018,58879980
+T Nagar,655,1,residential,1017,1442,16416470
+Ashok Nagar,2677,1,commercial,1628,1782,48183320
+Tondiarpet,902,4,residential,762,1061,9088460
+Egmore,2441,2,commercial,1393,442,56355670
+Ambattur,1562,4,residential,577,596,14605310
+Thiruvanmiyur,1232,1,residential,486,1016,28421060
+Karapakkam,1515,2,residential,822,1120,18394100
+Alandur,1478,2,commercial,1024,1384,20885440
+Pallavaram,1130,4,commercial,1420,751,11798960
+Kolathur,2416,5,commercial,615,534,24857890
+Madipakkam,1301,3,residential,283,490,14076750
+KK Nagar,1263,1,residential,781,495,21562150
+Kolathur,2984,1,residential,455,1258,29916930
+Perungudi,1627,2,commercial,1758,739,22960540
+Egmore,1957,5,commercial,757,1758,45652830
+Thiruvanmiyur,2369,1,commercial,905,1304,54539590
+Kolathur,1525,3,residential,1186,1414,15584140
+Besant Nagar,1321,3,residential,1514,1241,34670660
+Villivakkam,1731,5,residential,911,1142,18834270
+Royapettah,889,4,residential,1200,504,18299840
+Guindy,1660,3,residential,449,1564,26924990
+Villivakkam,2832,1,commercial,1480,1169,29765240
+Perambur,1938,2,residential,498,644,21567340
+Pammal,2450,5,commercial,1609,727,21465470
+T Nagar,1055,5,commercial,635,122,27088370
+Alandur,1331,4,residential,386,189,19207140
+Kilpauk,2197,5,commercial,1451,1364,46759890
+Thiruvanmiyur,2190,5,residential,1984,792,50989120
+ECR,1966,4,residential,1819,1282,31913770
+Egmore,1879,1,residential,1177,1341,43254510
+Egmore,2594,4,residential,1139,1928,60127930
+Purasawalkam,1862,2,residential,517,1214,31879590
+Ambattur,2546,2,commercial,1260,226,23141960
+OMR,1643,5,commercial,103,1484,20401490
+Thiruvanmiyur,881,1,commercial,682,584,20355540
+Ashok Nagar,1898,3,residential,1649,875,34496550
+Keelkattalai,1191,5,commercial,1972,1568,11903180
+Kodambakkam,1441,5,residential,796,1326,26595160
+Egmore,1625,5,commercial,1393,1696,37987510
+Guindy,2076,5,commercial,770,1645,33861700
+Ashok Nagar,692,1,commercial,1866,595,12488900
+Thoraipakkam,1921,2,commercial,668,1515,26139500
+Villivakkam,2138,5,commercial,69,532,23174270
+Tondiarpet,2956,5,residential,721,953,28757830
+Avadi,1120,3,residential,1132,703,8765280
+Ashok Nagar,768,5,residential,1170,1211,14467060
+Tambaram,1860,4,commercial,658,1273,17256180
+Sholinganallur,2928,4,commercial,697,1667,38562470
+Perungudi,2273,1,commercial,1558,830,31860900
+Purasawalkam,2712,1,residential,958,1067,46163420
+Guindy,2830,5,commercial,1433,1292,45906670
+Kilpauk,767,4,commercial,420,1989,16606440
+Royapettah,749,2,residential,1988,158,15174280
+Egmore,900,5,residential,1768,814,21329040
+Pammal,902,1,residential,820,1238,7726480
+Saidapet,1219,2,commercial,788,1854,18471440
+Mylapore,2674,1,commercial,1050,388,64257980
+Vadapalani,2139,1,commercial,91,1393,36452730
+Villivakkam,2656,4,residential,1092,250,28423400
+Perungudi,755,4,residential,428,1793,11076880
+Nungambakkam,1496,4,residential,908,234,39441240
+Nungambakkam,2632,3,residential,1476,603,68784080
+Karapakkam,1965,2,commercial,1767,1933,23714330
+Kotturpuram,1303,4,residential,382,683,30522580
+Chromepet,2767,1,commercial,287,1471,26363310
+Velachery,2416,5,commercial,77,1456,36927910
+Nungambakkam,1453,5,commercial,318,1291,38460460
+Porur,2205,4,residential,1437,597,26964270
+Saidapet,1789,1,commercial,876,981,26901960
+Avadi,2541,3,residential,1813,1625,19351850
+Saidapet,1447,4,commercial,1344,1175,22190800
+Kotturpuram,1488,3,residential,67,998,34630730
+Karapakkam,2432,3,residential,917,1945,29510350
+Kolathur,902,5,residential,1923,308,9661530
+Adyar,1975,4,commercial,1988,1439,43893040
+Tondiarpet,2579,5,residential,136,1185,25196300
+Medavakkam,2306,4,residential,696,276,23614160
+Chromepet,2266,4,commercial,1864,1980,21954600
+Pallavaram,841,5,residential,238,55,9145900
+Perambur,610,2,commercial,104,1803,6932680
+Ashok Nagar,1605,5,commercial,948,1085,29549200
+Besant Nagar,1344,5,residential,1751,1184,35559090
+Medavakkam,2122,2,commercial,415,839,21465690
+Perungudi,2690,1,residential,1790,1581,37657260
+ECR,1701,4,residential,1522,1546,27678060
+Perambur,2118,2,residential,932,635,23526000
+Kodambakkam,2074,4,residential,887,1389,37832090
+Egmore,1549,2,residential,379,1068,35865330
+Perambur,1223,4,residential,88,1330,13995400
+Tambaram,1522,3,commercial,520,1654,14055840
+Medavakkam,2841,4,residential,1392,264,28929840
+Mylapore,1763,5,commercial,1145,1661,42938310
+Chromepet,1004,4,residential,365,1532,10058470
+Karapakkam,1252,1,commercial,1503,756,15068610
+Pallikaranai,816,3,commercial,1309,1363,9306030
+KK Nagar,1599,5,residential,881,1475,27829950
+Guindy,2821,2,residential,672,573,45379480
+Kotturpuram,2548,4,residential,763,1273,59114930
+Villivakkam,2617,2,residential,1923,1938,27604830
+Red Hills,1733,1,commercial,1544,815,12171200
+Pammal,1643,5,commercial,237,1851,14629610
+Villivakkam,1036,2,residential,1831,1708,11018130
+Avadi,840,4,residential,1659,1469,6758290
+Avadi,2479,3,commercial,1514,128,18961680
+Besant Nagar,1669,1,residential,57,1961,43462710
+Kolathur,2261,4,commercial,246,1913,23121180
+Purasawalkam,818,2,residential,860,991,14123360
+Mylapore,1428,4,residential,1663,1670,34722050
+Red Hills,2872,3,commercial,1724,339,20454240
+Mylapore,982,5,commercial,169,1686,24242110
+KK Nagar,1264,2,residential,1011,1561,21675010
+Pallikaranai,905,1,residential,1695,1065,9977650
+Anna Nagar,1986,2,residential,1009,1662,41889070
+Red Hills,2879,2,residential,1027,1811,20329210
+Royapettah,1666,2,residential,1138,79,33559940
+Chromepet,1217,5,residential,1238,855,12215400
+Nungambakkam,1671,4,residential,619,1749,43945090
+Mylapore,2759,4,residential,918,528,66748980
+Madhavaram,1678,4,residential,1991,120,14758650
+Tambaram,2586,2,residential,253,1967,23482670
+Chromepet,1077,5,commercial,533,215,10946250
+Thoraipakkam,1317,2,residential,1922,1884,17908040
+Madhavaram,1999,2,commercial,1625,345,17196450
+Kolathur,895,3,commercial,1354,1414,9275740
+Kilpauk,2585,5,commercial,1467,1961,54883210
+Saidapet,1326,4,residential,600,504,20439840
+OMR,2648,4,commercial,1024,946,32286960
+Perambur,2026,1,residential,1906,1046,22298860
+Porur,2202,1,residential,1290,1422,26452620
+Ambattur,1579,5,residential,1489,1260,14836150
+Tondiarpet,1406,5,residential,552,1675,14012400
+Besant Nagar,2430,3,commercial,1090,1744,63505740
+Alandur,2073,1,residential,1127,1663,29049130
+ECR,1352,4,residential,1435,332,22146970
+Anna Nagar,618,1,residential,1895,289,13021690
+Mylapore,2407,3,commercial,858,470,58156300
+Vadapalani,1155,3,residential,1947,1793,19915930
+Madipakkam,1248,1,residential,1911,881,13123210
+Thiruvanmiyur,1203,3,residential,1234,389,28041740
+Triplicane,2492,4,residential,1643,395,45358050
+Sholinganallur,2593,1,residential,328,1560,33780200
+Medavakkam,1781,4,residential,1597,1446,18272310
+ECR,2912,3,residential,392,1353,46968280
+Kotturpuram,843,4,residential,987,87,19936170
+Velachery,988,3,residential,1142,641,15187260
+Kilpauk,1741,4,commercial,744,1669,37057040
+Egmore,2741,5,commercial,129,1925,63709550
+Tondiarpet,2848,4,residential,1297,1381,27535910
+Vadapalani,2455,4,commercial,1658,1767,42181420
+Egmore,2960,5,residential,1282,1802,68693820
+Adyar,2487,4,residential,470,1708,55222180
+Madhavaram,1615,5,commercial,1259,815,14381950
+Pammal,2460,3,residential,1073,1426,21249310
+Triplicane,1147,3,residential,1767,1884,20932290
+Guindy,2528,4,commercial,1539,305,40958850
+Anna Nagar,1775,4,residential,561,369,37832190
+Vadapalani,864,5,commercial,847,650,15369650
+Karapakkam,846,4,residential,277,587,10714670
+Thoraipakkam,2570,5,residential,1657,1195,35314350
+Sholinganallur,2565,1,commercial,1725,1880,33333550
+Perungudi,2416,2,commercial,663,822,34057970
+Keelkattalai,2973,3,commercial,579,81,28661310
+Nungambakkam,1351,2,residential,1003,384,35360490
+Besant Nagar,975,2,residential,918,1214,25555540
+Adyar,1727,2,commercial,772,1224,38206440
+Pallavaram,1618,3,commercial,188,1757,16550320
+Sholinganallur,1296,5,residential,1970,1300,17447500
+Ambattur,2374,1,commercial,1055,1974,21384290
+Egmore,1264,3,residential,86,1274,29466740
+Medavakkam,1229,5,residential,613,1065,12966750
+ECR,979,3,commercial,1104,415,16042200
+Purasawalkam,1428,1,commercial,468,1182,24355320
+Thoraipakkam,2358,2,commercial,443,1975,32031850
+T Nagar,2367,3,commercial,1591,965,59506850
+Red Hills,2044,4,residential,1668,662,14798120
+Kotturpuram,2950,5,residential,1532,1298,68471480
+Purasawalkam,2641,2,residential,456,1351,45120160
+Royapettah,2413,4,commercial,1358,1414,48735540
+Villivakkam,998,1,residential,1456,1247,10506320
+T Nagar,1005,5,commercial,1609,341,25780910
+Thiruvanmiyur,613,3,commercial,1655,1377,14411170
+Egmore,1251,4,residential,1168,1618,29249880
+Ashok Nagar,2801,1,residential,837,1650,50460150
+Madipakkam,760,1,commercial,512,1803,8032280
+Kilpauk,1727,2,residential,904,529,36500640
+Purasawalkam,1591,3,residential,308,1204,27433440
+Purasawalkam,2647,4,residential,197,1531,45527910
+KK Nagar,2120,1,commercial,841,310,36135550
+Porur,2904,1,commercial,446,722,34946820
+Porur,2008,3,commercial,1135,1782,24417970
+Chromepet,1360,1,commercial,251,956,13019210
+Pammal,851,2,commercial,1611,1644,7387190
+Tondiarpet,2092,4,commercial,51,703,20443330
+Chromepet,1762,1,residential,607,1515,16798050
+Sholinganallur,2630,1,residential,892,1157,34249120
+Avadi,1955,4,commercial,228,501,15231060
+Ambattur,2673,4,commercial,907,1893,24535930
+Kilpauk,2218,3,residential,227,398,47000730
+Adyar,2160,3,commercial,480,1983,47866680
+Kilpauk,652,3,residential,1784,1129,14007640
+Besant Nagar,641,5,residential,340,778,17367880
+KK Nagar,635,2,residential,1557,1723,10948230
+ECR,2824,5,residential,1316,1502,45808120
+Mogappair,2597,5,commercial,1638,425,35710600
+Besant Nagar,1929,3,commercial,1034,996,50512460
+Guindy,2666,1,residential,95,1038,42759730
+Kilpauk,2654,2,commercial,1786,807,55912420
+Red Hills,2349,2,residential,1096,261,16677760
+Keelkattalai,762,4,commercial,1681,80,7751750
+Alandur,1541,5,residential,366,839,22272140
+Keelkattalai,2249,1,residential,420,1245,21444700
+Avadi,1485,4,residential,1604,1361,11602860
+Perungudi,1760,1,commercial,1512,1789,24642840
+Purasawalkam,1841,4,residential,815,1840,31782650
+Keelkattalai,2604,3,residential,757,1278,25099030
+Kotturpuram,1881,5,commercial,145,1034,43964390
+ECR,735,2,commercial,1164,1442,11944120
+Alandur,924,5,residential,534,1363,13604780
+Medavakkam,2222,3,residential,580,1645,22575200
+Vadapalani,2782,4,residential,250,937,47844020
+Tondiarpet,2464,3,residential,1531,1946,23703610
+Vadapalani,2536,2,commercial,1717,1393,43270430
+Ashok Nagar,1812,4,commercial,1786,173,33119780
+Tondiarpet,1981,2,residential,1937,934,18985290
+Adyar,2677,2,commercial,1324,310,59115400
+Mylapore,2715,5,residential,88,821,65872760
+Kilpauk,1508,2,residential,238,1517,31895420
+Mogappair,2703,1,residential,950,1065,36550400
+Kodambakkam,2351,4,residential,1160,406,42843760
+KK Nagar,838,1,commercial,1024,1016,14304160
+Velachery,2213,2,residential,549,995,33427750
+Madipakkam,1190,5,residential,1651,250,13152450
+Tondiarpet,1657,4,residential,1082,732,16258120
+Nungambakkam,2062,5,residential,959,1471,54255210
+Pallikaranai,1006,2,commercial,324,308,11337480
+Pallavaram,1133,3,residential,1679,1813,11623530
+Red Hills,2984,4,commercial,1065,475,21415750
+KK Nagar,1214,5,residential,93,1898,21307430
+Mogappair,2099,5,commercial,1371,586,28994510
+Tambaram,2306,1,residential,623,357,20858570
+Purasawalkam,1810,2,commercial,734,1437,30975820
+Thoraipakkam,1589,1,commercial,1399,1869,21456790
+Thoraipakkam,877,2,commercial,177,1518,12069930
+Ashok Nagar,2332,4,commercial,1392,676,42479360
+Ashok Nagar,1273,3,commercial,268,713,23322080
+Ashok Nagar,2042,2,residential,91,1480,36992250
+Madipakkam,2631,5,residential,551,430,28330750
+Velachery,1621,4,commercial,297,1433,24842830
+Vadapalani,2121,3,commercial,781,548,36446030
+Kotturpuram,924,4,commercial,1546,1471,21715860
+Anna Nagar,1900,4,residential,381,577,40457870
+Medavakkam,2654,1,residential,633,289,26646790
+Madipakkam,1022,2,residential,94,333,11012980
+Perungudi,982,1,residential,453,375,13860350
+KK Nagar,2189,3,commercial,1545,1457,37527470
+Karapakkam,1931,2,commercial,529,731,23416310
+Adyar,2822,2,residential,1220,1051,62280960
+Madhavaram,2268,2,residential,784,1212,19490320
+Tondiarpet,2446,3,commercial,1299,985,23582650
+Ambattur,2355,4,commercial,156,1400,21731200
+Madhavaram,2071,3,residential,1599,934,17936190
+Kotturpuram,1374,4,commercial,1357,411,32117710
+Villivakkam,1447,3,commercial,1404,1175,15526300
+Velachery,2482,3,residential,1083,792,37594170
+Villivakkam,2532,1,residential,1345,1297,26616870
+Velachery,716,1,commercial,742,650,10826900
+Karapakkam,1080,1,commercial,814,1639,13003740
+Anna Nagar,2690,2,commercial,1324,852,56689720
+Medavakkam,861,4,commercial,1035,1875,9083250
+Sholinganallur,1698,1,commercial,1693,1490,22079750
+Thiruvanmiyur,2574,4,commercial,916,319,59743440
+Kilpauk,1790,4,residential,1199,738,38100530
+Velachery,791,1,commercial,1054,1821,11889460
+Egmore,1841,5,residential,411,1679,43005290
+Chromepet,1485,1,commercial,1960,1719,14090740
+OMR,1044,1,commercial,1043,1743,12556130
+Karapakkam,2620,1,commercial,1222,1702,31460820
+Mylapore,1236,4,commercial,1026,1519,30151940
+Madipakkam,687,1,commercial,1965,1725,7196250
+Tondiarpet,1338,4,commercial,1804,1132,13175520
+T Nagar,2896,4,commercial,1663,1490,72857250
+Kolathur,2717,5,residential,559,1728,27822930
+Kolathur,1507,1,commercial,600,363,15175480
+Ambattur,1270,2,commercial,673,361,11681910
+Kilpauk,986,5,residential,1135,205,21391050
+Purasawalkam,1447,4,residential,199,1812,25116570
+KK Nagar,1074,5,commercial,674,55,18972100
+Chromepet,2555,3,commercial,645,1668,24623530
+Madhavaram,1908,4,commercial,124,298,16799880
+Medavakkam,674,4,commercial,1010,1668,7222780
+Villivakkam,726,5,residential,1423,1932,8224570
+Saidapet,1782,3,commercial,844,1512,27077320
+Alandur,1316,4,commercial,1652,435,18924000
+Royapettah,2449,4,commercial,1330,1807,49441220
+Tambaram,2648,1,residential,803,172,23934970
+Vadapalani,1465,2,residential,1164,1312,25094320
+Velachery,2155,4,residential,435,1804,32831090
+Perungudi,2577,1,commercial,1584,431,36131560
+Kodambakkam,1005,5,commercial,1688,1142,18709920
+Red Hills,1913,4,residential,1929,1637,13829070
+Kolathur,1151,5,commercial,1104,379,12189640
+Purasawalkam,651,2,residential,594,1535,11275900
+Alandur,2471,4,commercial,1213,687,35105870
+Keelkattalai,2193,2,residential,1088,154,21072940
+Pallavaram,1664,1,residential,81,1594,16722190
+Thiruvanmiyur,613,5,commercial,1144,1462,14733320
+Perungudi,2919,1,residential,1257,188,40945630
+Triplicane,2004,4,residential,623,1765,36570250
+Saidapet,2707,3,commercial,181,1582,40982670
+Perambur,1933,4,residential,1738,1640,21710500
+ECR,1498,4,residential,456,1600,24481200
+Triplicane,2872,3,commercial,1999,1487,51986570
+Ashok Nagar,1225,5,commercial,1196,412,22723720
+KK Nagar,2107,4,residential,1392,1661,36282960
+Nungambakkam,1790,5,residential,1407,1684,47152290
+Besant Nagar,2300,4,residential,1732,706,60285160
+Besant Nagar,1493,2,commercial,1856,1742,38955520
+Saidapet,2044,1,commercial,1436,993,30698480
+Tambaram,2454,5,residential,1261,1068,22730230
+Perambur,1055,5,commercial,177,548,12324230
+Chromepet,1261,2,residential,751,519,12221190
+KK Nagar,2066,5,residential,1106,1732,35747420
+Adyar,2954,3,residential,435,1015,65375650
+Alandur,2973,5,residential,1643,1055,42247650
+Vadapalani,1237,4,commercial,109,405,21607350
+Tondiarpet,2756,1,residential,1038,1824,26207140
+T Nagar,2671,1,commercial,705,1060,66847350
+Chromepet,1881,3,residential,655,1528,18225630
+Red Hills,1151,1,commercial,1508,665,8105000
+ECR,2390,1,commercial,147,1543,38320930
+Perambur,627,2,commercial,1702,277,7100820
+Tambaram,1596,1,residential,1700,301,14416960
+Besant Nagar,2152,2,commercial,503,1190,56179250
+Royapettah,1665,2,commercial,1401,154,33523790
+OMR,1739,4,commercial,383,1015,21408250
+Egmore,978,1,residential,871,1897,22524570
+Kolathur,2546,1,residential,1032,1161,25511960
+Pammal,764,1,commercial,1286,1353,6525580
+Keelkattalai,830,4,commercial,785,1319,8392990
+Keelkattalai,926,1,commercial,637,299,8903190
+ECR,1866,2,residential,1959,1346,30004210
+Anna Nagar,2607,2,residential,1157,1877,54914070
+Perambur,2991,1,residential,1237,74,32986190
+Porur,1248,3,residential,655,490,15373650
+Saidapet,1912,5,commercial,1392,1082,29317120
+Anna Nagar,1130,1,residential,1288,618,23790880
+Madhavaram,2001,2,residential,521,261,17272010
+Medavakkam,1536,4,residential,306,1595,15880900
+Thoraipakkam,726,1,residential,1421,1781,9808710
+Thoraipakkam,1524,4,residential,1721,448,21070030
+Ambattur,2876,3,residential,1664,287,26239320
+ECR,2179,1,residential,1561,1106,34891710
+Velachery,2244,1,commercial,302,1955,33716700
+Tondiarpet,1203,5,residential,923,702,12104270
+OMR,2085,4,residential,777,1161,25534710
+Pallavaram,1327,1,commercial,1741,576,13309910
+T Nagar,2511,2,commercial,1847,465,62964050
+Royapettah,2078,4,residential,622,1655,42062700
+KK Nagar,1670,3,residential,711,1187,28756970
+Adyar,2086,3,residential,109,130,46331350
+Kilpauk,2781,2,residential,221,1739,58620390
+Pallavaram,601,3,commercial,841,802,6385870
+KK Nagar,2319,2,commercial,216,921,39675360
+Pallikaranai,1120,2,commercial,1106,1612,12500220
+Pallikaranai,2512,2,residential,1678,652,27822020
+Perambur,2294,1,residential,1494,875,25274300
+Kodambakkam,2242,2,commercial,1296,567,40568520
+Tondiarpet,712,4,commercial,690,145,7323700
+Nungambakkam,1754,1,residential,288,1198,45691680
+Porur,724,1,commercial,825,1609,8732390
+Purasawalkam,895,2,commercial,1237,1951,15375110
+Keelkattalai,2363,3,residential,863,203,22847230
+Saidapet,2825,2,residential,1192,723,42586480
+Madhavaram,1625,4,residential,1497,1496,14277810
+Tambaram,1385,3,commercial,1469,1807,12769270
+Madipakkam,1722,3,commercial,1260,1567,18405320
+Ashok Nagar,2499,1,commercial,1975,1320,44980450
+Velachery,941,2,commercial,1339,77,14344970
+Nungambakkam,2334,4,commercial,488,851,61225560
+KK Nagar,1860,1,commercial,524,722,31714920
+Velachery,607,3,residential,1874,1404,9405140
+Karapakkam,937,5,residential,1816,1666,11836560
+KK Nagar,856,5,residential,1011,857,15217170
+Kolathur,1133,2,commercial,602,1353,11545780
+Pallavaram,1161,5,residential,613,1706,12261110
+Alandur,935,1,residential,718,1225,13155100
+Pammal,2135,5,residential,359,1097,18835670
+Karapakkam,2560,5,residential,555,1598,31378330
+Anna Nagar,1076,5,residential,1487,1076,23228610
+Tondiarpet,2013,1,commercial,1798,1362,19129120
+Karapakkam,664,1,residential,1033,441,8048710
+Ashok Nagar,2807,4,commercial,1655,1671,50976410
+Besant Nagar,2669,1,residential,519,1880,69442850
+Alandur,2294,1,commercial,970,1152,32171420
+Red Hills,1093,4,residential,1647,1819,8095890
+Chromepet,875,5,residential,1605,735,8952850
+Thoraipakkam,736,3,commercial,1840,474,10275040
+Kodambakkam,1777,4,commercial,265,432,32555470
+Perungudi,2008,4,commercial,680,1604,28613840
+Ambattur,2813,3,residential,1694,1188,25634780
+Thoraipakkam,2543,2,residential,1796,1811,34468260
+ECR,2484,5,commercial,1888,1358,40345280
+Karapakkam,792,3,commercial,1991,1061,9812010
+Velachery,2956,2,commercial,1478,537,44544620
+Ashok Nagar,2448,2,commercial,394,1054,44302140
+Thoraipakkam,2150,3,commercial,1473,814,29368790
+Purasawalkam,638,2,commercial,691,282,11100170
+Pallavaram,2805,3,residential,1352,765,28401800
+Mylapore,2305,4,residential,582,332,55877620
+Sholinganallur,1351,5,commercial,1754,836,18191860
+Thiruvanmiyur,1081,3,residential,930,1350,25212500
+Madipakkam,2714,4,residential,276,1842,29009520
+Ashok Nagar,2290,3,commercial,149,1024,41621590
+Avadi,672,1,commercial,1536,1670,5046400
+Perungudi,2716,3,commercial,290,448,38441580
+Kilpauk,2881,3,residential,735,1061,60871810
+Anna Nagar,1178,4,residential,765,671,25272910
+Pallikaranai,2393,5,commercial,764,115,27030200
+Porur,2231,2,commercial,245,477,27040670
+Perungudi,1825,1,residential,477,802,25644070
+Pallikaranai,1027,1,residential,1147,1452,11331570
+Porur,1976,2,residential,1481,1275,23886950
+Ashok Nagar,2084,1,commercial,620,736,37601560
+Mogappair,699,4,residential,1341,181,9962210
+Nungambakkam,2141,5,residential,396,1275,56345200
+Mogappair,1850,2,commercial,1079,1058,25178730
+Triplicane,1411,4,commercial,1259,1272,25884170
+Pammal,1603,3,residential,1486,163,13994680
+Pallikaranai,2327,3,residential,725,1110,25966350
+Ashok Nagar,2313,2,commercial,841,1832,41818670
+Kilpauk,2415,5,residential,51,98,51458530
+Tambaram,1927,5,residential,880,1632,17983720
+Thiruvanmiyur,1918,5,commercial,607,366,44819010
+Perambur,995,5,residential,1695,1943,11532530
+Ambattur,2016,3,commercial,477,379,18554990
+Perambur,1367,2,residential,1178,239,15268540
+Kilpauk,2654,2,commercial,1496,664,55932640
+Madhavaram,1670,3,residential,1479,1035,14529650
+Tambaram,1502,5,commercial,177,1775,14188150
+Villivakkam,796,5,residential,511,500,9062450
+Villivakkam,1971,5,residential,389,629,21400890
+Madhavaram,1275,4,commercial,701,1237,11352970
+Kilpauk,1896,1,commercial,1185,145,39900950
+T Nagar,1766,4,residential,210,143,44733780
+Ashok Nagar,1833,2,commercial,821,1683,33185630
+Thiruvanmiyur,1153,4,commercial,1364,1525,26989800
+Mylapore,2910,3,residential,95,1725,70216250
+Porur,1595,2,commercial,1322,1710,19305500
+Triplicane,1818,2,residential,705,202,32980670
+Purasawalkam,1627,4,commercial,1449,838,28153030
+Keelkattalai,2170,3,commercial,470,66,21038860
+Royapettah,1351,3,residential,333,1132,27408070
+Besant Nagar,944,1,residential,149,1267,24635870
+OMR,621,2,residential,681,78,7714830
+Adyar,2128,1,residential,1906,1776,46799660
+Red Hills,1574,5,residential,1352,303,11688280
+Nungambakkam,2913,4,commercial,483,1091,76270210
+Chromepet,2256,1,residential,211,1040,21529850
+Egmore,1186,4,commercial,1302,733,27783580
+ECR,1927,1,residential,1849,1672,30822670
+Tondiarpet,2278,5,residential,605,1157,22314470
+Keelkattalai,1279,1,residential,907,205,12246950
+Keelkattalai,2847,3,residential,972,1371,27393060
+Anna Nagar,1575,3,commercial,1258,1765,33391500
+Tondiarpet,2738,1,residential,1433,539,26067790
+OMR,2402,4,commercial,1472,820,29317600
+Mylapore,944,1,residential,1179,960,22708650
+Ambattur,1048,3,commercial,318,1775,9795100
+Triplicane,2459,3,commercial,448,1941,44611960
+Kodambakkam,2009,2,residential,644,1781,36358560
+Purasawalkam,733,3,residential,554,1425,12826300
+Mogappair,1112,3,commercial,1826,309,15358340
+Alandur,1913,3,residential,573,330,27190150
+Egmore,834,2,commercial,1825,136,19385310
+Vadapalani,2430,1,residential,1906,767,41334020
+Sholinganallur,1779,3,commercial,1871,1896,23407610
+Porur,676,5,commercial,530,837,8802020
+Kodambakkam,1033,4,residential,1461,1066,19078310
+Guindy,2179,2,residential,775,926,35088210
+Pallikaranai,2705,3,residential,325,1111,30144310
+Besant Nagar,2853,5,residential,1679,1709,74775690
+Royapettah,2791,2,commercial,520,1169,56047240
+Keelkattalai,1708,5,commercial,1999,129,16870890
+Adyar,1151,3,commercial,354,1578,25691180
+Mogappair,2562,3,residential,1413,1021,34925510
+Vadapalani,2892,2,commercial,330,888,49411980
+Alandur,2969,3,commercial,1852,1400,41867400
+Mylapore,1528,4,residential,186,158,37256380
+KK Nagar,1042,2,residential,1585,120,17929950
+Tondiarpet,2976,3,commercial,1102,1106,28622660
+Chromepet,2400,2,commercial,870,1917,22979820
+Triplicane,1703,1,commercial,1646,1829,30648540
+Velachery,847,2,residential,1650,1368,12867780
+Porur,2141,4,commercial,888,576,26224560
+OMR,1831,2,commercial,1370,1769,22132740
+Tambaram,2589,4,commercial,792,1808,23789080
+Mylapore,2284,1,commercial,336,1003,54909080
+Guindy,1153,4,residential,517,663,18995630
+Madhavaram,2337,1,residential,1996,1440,19857100
+Purasawalkam,1163,3,residential,1686,343,20122980
+Nungambakkam,708,2,commercial,1944,1765,18540200
+Tondiarpet,1545,2,residential,143,317,14957670
+Pallikaranai,1048,3,residential,521,1472,11893070
+Pallikaranai,1661,2,commercial,481,809,18514590
+Guindy,1593,4,commercial,790,979,26009340
+Tambaram,1278,3,commercial,1461,269,11868190
+Avadi,2035,4,residential,439,1432,15783270
+Chromepet,2597,2,commercial,433,1505,24889650
+Kotturpuram,2512,4,residential,1519,1609,58235690
+Mylapore,1202,2,residential,1773,191,29051710
+Triplicane,1905,2,commercial,1281,960,34487550
+Keelkattalai,780,3,residential,151,938,7814930
+Tambaram,1868,4,commercial,1609,1770,17260750
+Madhavaram,1155,2,commercial,582,624,10063440
+Guindy,2954,5,commercial,484,1863,47915280
+Kilpauk,1921,1,commercial,1645,451,40390710
+Adyar,1039,3,residential,1701,318,23210230
+Madipakkam,2093,5,residential,281,578,22689330
+Anna Nagar,2526,3,commercial,1393,997,53386470
+Sholinganallur,2401,2,residential,554,1835,31411900
+Sholinganallur,2987,5,commercial,565,1575,39489750
+Pallikaranai,2063,2,commercial,1123,1228,22887730
+Red Hills,990,5,commercial,406,332,7646420
+Medavakkam,764,5,residential,1234,434,8310940
+Velachery,2190,1,residential,343,94,32979090
+Tondiarpet,2960,4,commercial,1026,1867,28594020
+Vadapalani,2775,1,commercial,1693,453,47222230
+Karapakkam,2664,5,commercial,1966,1281,32568460
+Mylapore,2460,4,commercial,1972,1520,59480600
+Purasawalkam,2924,4,commercial,520,335,50268600
+Red Hills,1920,3,commercial,1716,1567,13741520
+Saidapet,2012,4,residential,1236,113,30713680
+Purasawalkam,1633,5,residential,337,230,28484950
+T Nagar,2918,3,residential,1204,256,73329560
+Thoraipakkam,1031,5,commercial,736,284,14620340
+Pallikaranai,688,1,residential,767,1971,7600810
+Madhavaram,1246,1,residential,1436,1679,10602040
+Egmore,915,2,commercial,1855,1788,21180730
+ECR,998,2,commercial,426,506,16226460
+Red Hills,2873,2,residential,197,929,20363990
+Chromepet,849,1,residential,191,974,8166990
+Chromepet,2231,2,commercial,1744,1240,21357700
+Thiruvanmiyur,2547,1,commercial,526,945,58666900
+Kotturpuram,2269,5,commercial,741,877,52864870
+Sholinganallur,1473,5,residential,1980,1427,19742920
+Thoraipakkam,1589,4,commercial,1655,244,21958990
+Thiruvanmiyur,1242,5,residential,1332,1564,29186840
+Egmore,1067,4,residential,1408,613,25046080
+Besant Nagar,1144,3,commercial,867,1376,30095610
+Villivakkam,2002,5,residential,1975,675,21645250
+Besant Nagar,877,1,residential,1832,824,22827440
+Mylapore,2369,5,residential,795,547,57544370
+Pammal,653,4,residential,1601,799,6038490
+Mylapore,1032,5,residential,258,465,25486500
+Triplicane,2803,3,residential,124,1553,50835680
+Vadapalani,1279,3,commercial,1210,1131,22087260
+Kilpauk,1034,1,residential,1160,933,21768680
+Madhavaram,809,5,commercial,331,276,7598910
+Thiruvanmiyur,1220,4,commercial,1702,1258,28524580
+OMR,2351,2,residential,852,455,28451200
+Pallikaranai,2546,4,residential,1466,1250,28482700
+Tambaram,2715,3,commercial,597,755,24824950
+Alandur,640,2,residential,1633,50,9176350
+Nungambakkam,1049,5,commercial,269,575,27987550
+Karapakkam,1953,4,commercial,1552,143,23952680
+Perungudi,2311,5,residential,556,1421,33019360
+Madhavaram,2839,4,commercial,587,412,24685670
+Pallikaranai,976,1,residential,800,454,10827840
+Kotturpuram,2680,3,residential,761,1344,61998190
+Thoraipakkam,1716,3,residential,314,116,23595660
+Medavakkam,1033,2,residential,77,1057,10583870
+Tambaram,1127,3,residential,605,830,10529550
+T Nagar,2652,2,residential,654,778,66536180
+Porur,2082,4,commercial,1112,815,25495800
+Pammal,1783,3,residential,1924,650,15483300
+Vadapalani,959,5,commercial,351,1745,16965650
+Velachery,2462,5,residential,1404,1213,37561280
+Anna Nagar,2800,1,commercial,1319,307,58871770
+Perambur,829,3,commercial,980,1035,9478600
+Sholinganallur,1881,1,commercial,1079,1754,24478890
+Avadi,642,5,residential,782,1484,5466540
+Anna Nagar,1492,3,commercial,1363,812,31681370
+Medavakkam,657,2,residential,954,383,6806980
+Ashok Nagar,2898,1,residential,321,1787,52226470
+Guindy,2664,1,residential,288,1197,42711720
+Pallikaranai,1965,5,commercial,1778,516,22255460
+Pammal,2110,2,residential,1629,1522,18092670
+Vadapalani,1014,5,residential,516,1763,17891680
+Pammal,1887,2,residential,981,1549,16228490
+Madipakkam,2509,4,residential,845,1865,26827650
+Ashok Nagar,1386,5,residential,1416,333,25613880
+Madipakkam,1429,1,residential,650,1681,15054760
+Anna Nagar,1526,5,commercial,542,859,32734540
+Red Hills,1847,2,commercial,100,1586,13160560
+Saidapet,1855,4,residential,1969,99,28322590
+Tambaram,2718,4,residential,1239,414,24983490
+Ambattur,2531,3,commercial,1745,1580,23078550
+Perambur,927,3,residential,1827,1677,10488570
+OMR,2787,5,residential,1251,1609,34067090
+OMR,2159,3,residential,1035,646,26280410
+Triplicane,1518,3,commercial,534,1030,27706100
+Adyar,1166,3,residential,1288,1803,25965480
+Madipakkam,2862,1,residential,1062,856,30113660
+Ambattur,792,3,commercial,1021,1404,7470790
+Medavakkam,2491,4,commercial,264,877,25461720
+Kotturpuram,1547,3,commercial,904,870,35951000
+Villivakkam,2491,3,commercial,523,1113,26534830
+Villivakkam,1617,2,residential,1346,437,17193720
+Kotturpuram,1935,3,residential,742,408,44901580
+Vadapalani,2667,2,residential,1653,1043,45514630
+Karapakkam,1753,4,commercial,1914,1618,21475580
+Saidapet,934,1,commercial,1116,231,14094960
+Ambattur,2681,2,residential,1769,866,24305910
+Keelkattalai,609,1,residential,1701,1404,5794290
+Porur,1307,5,commercial,1728,1977,16268520
+Perambur,1532,2,residential,1892,1182,17010120
+Thoraipakkam,769,3,commercial,1725,631,10720010
+Velachery,1276,5,residential,459,1357,19812770
+Red Hills,1524,5,commercial,1642,879,11300740
+Pallikaranai,945,4,residential,893,1483,10891030
+Guindy,2706,4,commercial,1900,143,43795280
+Sholinganallur,681,5,residential,479,694,9551290
+Besant Nagar,2406,4,residential,244,1798,63071880
+Triplicane,1932,1,commercial,913,1353,34826230
+Red Hills,2327,4,residential,745,234,16842390
+Avadi,1421,3,commercial,286,788,11061680
+Vadapalani,2226,4,commercial,375,1721,38354410
+Kotturpuram,2537,2,residential,72,722,58618520
+Kilpauk,2325,1,residential,1756,1349,48833240
+Porur,2567,5,commercial,1557,1679,31408990
+Tambaram,2658,1,commercial,1692,535,23966000
+Besant Nagar,2149,5,commercial,1920,78,56524880
+Karapakkam,1534,5,residential,281,1105,19099750
+Kilpauk,2666,3,residential,242,1618,56359180
+Perambur,778,3,residential,306,1399,8936740
+Madhavaram,709,3,commercial,620,630,6420300
+Velachery,2319,1,commercial,1004,311,34872360
+Pammal,677,1,residential,820,752,5833420
+Kilpauk,1232,3,commercial,1898,1658,26160780
+Kodambakkam,1578,2,residential,231,141,28686810
+Anna Nagar,2684,2,residential,978,421,56598260
+Porur,2665,2,residential,728,391,32227960
+Purasawalkam,928,4,residential,600,907,16309720
+Purasawalkam,2152,1,commercial,1976,399,36619240
+OMR,2496,4,residential,785,154,30506590
+Pammal,860,2,commercial,807,79,7566490
+ECR,2505,2,residential,1606,92,40296020
+Villivakkam,2424,5,residential,121,998,26156030
+Pammal,692,2,residential,1914,1386,6030860
+Chromepet,2833,1,residential,699,859,26994190
+Perungudi,843,2,residential,1992,1051,11960360
+Pallavaram,2840,1,commercial,1567,842,28437970
+Villivakkam,1482,1,commercial,420,369,15675240
+Saidapet,1448,2,residential,730,636,21958060
+Anna Nagar,2719,1,residential,918,1521,57142260
+Ashok Nagar,2122,4,residential,915,812,38717770
+Alandur,1003,2,residential,363,589,14300290
+Perambur,1362,5,commercial,1010,1560,15619100
+KK Nagar,2792,4,residential,489,1143,47993830
+ECR,857,3,residential,904,1078,14073680
+OMR,2453,5,residential,827,712,30116170
+Tondiarpet,1010,5,commercial,1397,1239,10225590
+Perambur,1172,2,residential,1923,1874,13020890
+Pallavaram,1988,3,residential,1255,1802,20195170
+Pallikaranai,1707,3,commercial,237,514,19194590
+Kodambakkam,2356,4,commercial,336,471,42972360
+Keelkattalai,2261,4,residential,884,871,22000460
+Thoraipakkam,2908,2,commercial,1616,1725,39408200
+Besant Nagar,2425,2,commercial,616,1894,63243440
+ECR,1108,2,commercial,1885,717,17905070
+Pallavaram,967,1,residential,1819,1294,9677290
+Alandur,1629,1,residential,1991,745,22826650
+Triplicane,1380,5,commercial,976,564,25518640
+Kilpauk,1590,1,residential,1368,1242,33421920
+Kilpauk,945,3,commercial,1480,1911,20144560
+Kodambakkam,2519,4,commercial,307,1422,45869770
+Adyar,1533,3,residential,1670,1837,34019020
+Karapakkam,1522,1,commercial,1407,599,18319690
+T Nagar,2780,5,residential,962,1759,70131540
+Alandur,1655,2,commercial,1927,384,23358290
+Mylapore,965,3,residential,343,1594,23529090
+Perambur,2046,3,commercial,1009,207,22897270
+Saidapet,2813,2,commercial,544,1479,42408640
+OMR,1387,4,commercial,365,1359,17171390
+Egmore,2985,4,commercial,1591,858,69141130
+Kilpauk,1260,5,residential,1160,284,27140640
+Saidapet,780,2,residential,1693,258,11905030
+Red Hills,1681,4,residential,298,1385,12296700
+Vadapalani,1345,5,residential,1463,1700,23473850
+Red Hills,1615,2,commercial,1318,1141,11493460
+Alandur,998,1,residential,1819,755,14000850
+Tambaram,2970,4,residential,203,403,27303730
+Vadapalani,774,1,commercial,243,1153,13249730
+Guindy,2652,3,residential,1664,905,42762600
+Adyar,939,5,commercial,468,1351,21330560
+Mylapore,1443,2,commercial,1891,1822,34764570
+Porur,2029,2,commercial,1127,1220,24542850
+Vadapalani,2763,2,residential,238,186,47251660
+Chromepet,1850,4,residential,1155,63,18114730
+Perambur,2903,2,residential,681,1427,32141870
+Perambur,2467,4,residential,706,51,27699660
+Red Hills,1213,1,residential,588,270,8600800
+Ambattur,2606,3,commercial,1465,1032,23789470
+OMR,1168,4,commercial,603,1471,14527010
+Ambattur,1723,1,commercial,278,710,15614700
+Pallavaram,627,1,commercial,973,1182,6324070
+OMR,1925,3,residential,1394,1592,23416620
+Mogappair,2203,2,commercial,1037,1816,29916010
+Kolathur,956,5,residential,1736,1662,10156720
+Velachery,1869,5,commercial,982,668,28709180
+Thoraipakkam,2406,5,commercial,694,875,33161300
+T Nagar,2610,2,residential,929,1973,65424630
+Nungambakkam,794,4,residential,67,387,21225170
+Chromepet,1513,1,commercial,367,1529,14443990
+Besant Nagar,702,1,commercial,1388,1823,18259680
+Pammal,2964,2,residential,921,250,25437950
+Egmore,2851,3,residential,493,1426,65941310
+Kotturpuram,2732,2,commercial,1270,1800,63000500
+Medavakkam,1186,4,residential,62,473,12437980
+Perungudi,2204,4,commercial,368,1823,31364680
+Thoraipakkam,983,4,commercial,219,1480,13800350
+Keelkattalai,2514,1,residential,1022,1388,23926380
+Tambaram,2465,1,residential,114,540,22307700
+Sholinganallur,694,1,commercial,1548,328,9081480
+Saidapet,1888,4,commercial,1991,1099,28776490
+Besant Nagar,1507,1,commercial,1080,1481,39218760
+Madipakkam,1051,1,residential,939,1305,11086350
+Mylapore,2013,1,commercial,830,1312,48368020
+Karapakkam,2387,2,commercial,1056,1790,28819600
+Sholinganallur,2900,2,commercial,277,1988,37906630
+Kotturpuram,655,3,residential,1533,641,15412710
+Nungambakkam,657,5,residential,584,1854,17728640
+Tambaram,1183,4,commercial,706,81,11208460
+Red Hills,1629,2,residential,1673,1615,11554750
+Karapakkam,2291,3,residential,1045,415,27873150
+Madhavaram,2759,5,residential,245,1283,24137930
+Saidapet,1337,5,residential,1799,521,20694210
+Perungudi,1261,1,commercial,1456,432,17713920
+Egmore,2747,1,residential,1285,406,63250510
+Kodambakkam,1826,5,commercial,112,318,33599680
+Alandur,2291,4,residential,1361,336,32592510
+Adyar,1672,4,commercial,961,1663,37269430
+Kodambakkam,2945,4,residential,1771,351,53507410
+Anna Nagar,2655,4,residential,241,672,56316070
+Kodambakkam,679,3,commercial,1989,1240,12522950
+Royapettah,2698,5,commercial,603,280,54668650
+Ambattur,2143,5,residential,337,575,19997150
+Medavakkam,832,5,commercial,917,1377,8969070
+Saidapet,2341,1,residential,396,1125,35200200
+Alandur,2111,4,commercial,1890,625,30034500
+Anna Nagar,2374,3,residential,1211,1073,50200530
+Kotturpuram,978,4,residential,1934,186,22989860
+Porur,2936,1,residential,716,1310,35293800
+Kilpauk,686,2,residential,508,778,14649480
+ECR,2279,2,commercial,1560,1575,36623000
+Besant Nagar,828,3,residential,603,1892,21872170
+Karapakkam,2745,1,commercial,1441,1211,32969510
+ECR,1950,1,commercial,1843,733,31228530
+Besant Nagar,898,2,residential,455,200,23617250
+Thiruvanmiyur,661,2,commercial,1357,198,15427230
+Karapakkam,1067,4,commercial,1362,715,13307300
+Kilpauk,1251,2,commercial,1566,1391,26437060
+Triplicane,1849,1,commercial,1576,790,33321600
+Perungudi,2400,4,residential,291,561,34163010
+Triplicane,1256,1,residential,561,1598,22666030
+Alandur,2825,1,residential,1201,1391,39584310
+KK Nagar,1103,5,commercial,1181,846,19408110
+Nungambakkam,608,1,residential,1599,604,15853890
+ECR,1083,4,commercial,1282,874,17828940
+Kotturpuram,2418,1,residential,546,1739,55667140
+Tambaram,2395,5,residential,391,1615,22220850
+Keelkattalai,804,1,residential,174,1220,7730500
+Guindy,2847,4,residential,1916,689,46028640
+Karapakkam,1496,1,residential,894,1347,18003420
+Tambaram,1191,2,commercial,1284,1426,10897760
+Egmore,1760,4,commercial,365,1777,40990670
+Besant Nagar,1346,3,residential,1791,1100,35312450
+Saidapet,1596,4,commercial,597,1781,24438910
+Madhavaram,1286,1,residential,1577,1977,10923070
+Ashok Nagar,1656,1,commercial,1291,1417,29836770
+Royapettah,2202,5,residential,1053,1535,44675950
+Kodambakkam,829,4,commercial,1626,1521,15379860
+Velachery,2631,1,residential,1431,1004,39503290
+Purasawalkam,2585,3,residential,973,1748,44276430
+Guindy,1402,4,commercial,1968,890,22898000
+Kotturpuram,1176,4,residential,1540,114,27566440
+Vadapalani,1925,4,commercial,803,1055,33242650
+OMR,2865,3,commercial,473,1951,34728310
+Keelkattalai,1693,4,residential,907,823,16605230
+Madhavaram,2193,2,residential,1145,590,18859650
+Keelkattalai,727,3,residential,406,1831,7262960
+Saidapet,1516,3,residential,1600,807,23077720
+Karapakkam,2338,5,commercial,791,1455,28708250
+Guindy,2446,1,commercial,233,1516,39213710
+ECR,2477,5,residential,1970,173,40276580
+Egmore,2488,2,commercial,67,1733,57451330
+Pallavaram,694,3,residential,919,931,7306810
+Purasawalkam,1681,3,commercial,387,1003,28967530
+Mogappair,1553,1,commercial,130,1660,21042600
+Chromepet,813,5,residential,148,732,8436820
+ECR,727,2,residential,748,1471,11835760
+Pallavaram,1924,1,commercial,98,1348,19331180
+Tambaram,1790,5,residential,1266,1007,16756420
+Egmore,2358,5,residential,769,730,54916350
+Adyar,2422,3,residential,1124,766,53647160
+Kilpauk,1678,3,commercial,1875,1615,35529650
+Mylapore,1171,1,commercial,664,1791,28149160
+Medavakkam,1411,4,commercial,606,104,14675540
+Porur,673,1,residential,945,748,8148830
+Karapakkam,1667,1,commercial,1299,271,20078210
+Saidapet,1162,4,commercial,1407,675,17932650
+Guindy,1240,4,residential,183,1035,20389450
+Egmore,1172,2,commercial,1646,1981,27094460
+Guindy,1378,3,commercial,1192,1939,22360840
+T Nagar,2868,1,commercial,780,1498,71751080
+Madipakkam,2340,3,residential,239,1800,24936050
+ECR,1407,1,commercial,1975,267,22552570
+Karapakkam,635,1,commercial,794,1582,7667020
+Alandur,2815,4,commercial,697,1331,39921910
+Keelkattalai,1462,1,commercial,332,116,14017760
+Tambaram,1971,2,commercial,50,1174,17989540
+Kotturpuram,1156,1,commercial,780,357,26684720
+Guindy,2678,5,residential,1642,443,43498180
+Kilpauk,2370,2,residential,766,1956,49953460
+Ambattur,1744,1,commercial,1044,1497,15733920
+Besant Nagar,1343,4,commercial,522,862,35457420
+Red Hills,1124,5,commercial,1173,550,8537350
+Kotturpuram,1321,5,residential,1618,136,31046660
+Tambaram,1080,2,commercial,152,1229,9963240
+Besant Nagar,1454,5,commercial,927,1453,38449530
+Velachery,957,5,commercial,1804,1948,14936880
+Perambur,2853,3,residential,52,1882,31755120
+Anna Nagar,1973,5,commercial,1768,737,42065120
+Ambattur,1617,5,residential,537,728,15247030
+Villivakkam,1152,1,commercial,813,1773,12134430
+T Nagar,2163,1,commercial,140,1544,54156240
+T Nagar,698,5,residential,1509,222,18115670
+Villivakkam,1845,2,commercial,670,1024,19598040
+Sholinganallur,2763,4,commercial,1910,980,36384300
+Madhavaram,2955,2,residential,839,569,25352790
+Madipakkam,2194,5,residential,1518,1194,23663340
+Madipakkam,2096,5,commercial,1912,1787,22590920
+Ashok Nagar,2733,4,residential,375,247,49765370
+Pallavaram,695,5,residential,1907,59,7602290
+Pallikaranai,1795,5,residential,1214,259,20423940
+Perambur,1651,3,commercial,289,252,18586470
+OMR,2680,1,commercial,1581,1289,32179390
+Tondiarpet,724,3,residential,60,1903,7248880
+Royapettah,1053,3,commercial,662,620,21452100
+Perambur,1213,4,residential,1090,637,13863020
+Purasawalkam,2752,1,residential,1720,1114,46803440
+ECR,1010,1,commercial,854,1467,16208620
+Avadi,2990,3,residential,540,65,22845400
+Pallikaranai,1192,2,residential,1911,1252,13266370
+Anna Nagar,2337,5,residential,199,1978,49737930
+Perungudi,2123,4,commercial,1055,1631,30204010
+Kotturpuram,2437,1,residential,697,801,56134110
+Guindy,2764,1,commercial,723,1967,44259170
+Madipakkam,942,5,residential,509,65,10612950
+Thiruvanmiyur,2636,2,commercial,681,655,60867750
+Chromepet,2262,5,commercial,861,477,22176870
+Purasawalkam,1132,5,commercial,1617,1606,19848910
+Kilpauk,1573,4,residential,1601,335,33539550
+Besant Nagar,1060,4,commercial,528,1453,28075480
+Anna Nagar,1273,4,residential,529,1826,27233510
+Tondiarpet,1084,4,residential,1353,260,10819950
+Velachery,944,1,commercial,1204,333,14236480
+Nungambakkam,827,2,commercial,1004,351,21737760
+Pallikaranai,1435,1,commercial,1034,1903,15807180
+Pallikaranai,682,4,residential,478,801,8046060
+Karapakkam,1637,4,commercial,1539,1063,20124530
+Kodambakkam,1399,5,residential,1349,1672,25797670
+Medavakkam,1160,3,commercial,376,272,12020320
+Thiruvanmiyur,1110,1,residential,474,645,25630500
+Pallikaranai,2810,1,residential,1185,502,30980670
+OMR,2874,5,commercial,1173,385,35163950
+Guindy,1929,5,commercial,255,1529,31540090
+Besant Nagar,1098,5,commercial,1422,151,29220860
+Pallavaram,1070,5,residential,361,83,11428630
+Perungudi,2449,5,commercial,1729,77,34946470
+Pammal,1753,3,residential,347,67,15330470
+Velachery,1605,4,commercial,868,1247,24581720
+Red Hills,1978,4,residential,1892,959,14313040
+Perungudi,2346,1,commercial,1805,1539,32842190
+OMR,2145,4,commercial,1363,1641,26206210
+Kilpauk,877,1,residential,457,947,18506270
+Kilpauk,735,1,residential,1128,809,15496240
+Karapakkam,2139,1,commercial,1827,1087,25683170
+Kilpauk,2646,3,commercial,1841,576,55900910
+Besant Nagar,1822,3,commercial,675,527,47767170
+OMR,1372,5,commercial,1424,240,17133200
+Egmore,674,4,residential,1262,169,16032140
+Sholinganallur,875,4,residential,971,663,11899930
+Thoraipakkam,1680,4,residential,1875,236,23176810
+Madipakkam,1699,2,residential,1285,460,18056850
+Villivakkam,2377,1,residential,191,1566,25036310
+Kolathur,882,3,residential,1864,934,9139440
+Sholinganallur,1671,1,residential,1821,1040,21740350
+Adyar,1527,3,commercial,1382,522,33954020
+Perambur,1838,5,commercial,73,1586,20900910
+Velachery,2399,4,residential,1890,1506,36430260
+OMR,2575,4,residential,1848,1957,31329320
+Velachery,1761,3,residential,1151,824,26774490
+Pammal,2878,1,commercial,1237,694,24523390
+Thoraipakkam,2868,3,residential,1154,1939,39032740
+Keelkattalai,1479,5,residential,585,166,14764610
+Vadapalani,1441,3,residential,320,798,24899080
+Guindy,2277,5,commercial,1583,905,37066650
+Chromepet,996,5,residential,626,114,10176140
+Egmore,2601,1,commercial,159,420,59948250
+Villivakkam,2572,1,residential,1110,1626,27035460
+Mylapore,2169,4,commercial,1595,807,52543970
+Besant Nagar,837,1,commercial,263,1377,21843770
+Alandur,1299,3,residential,530,1718,18540780
+Purasawalkam,808,1,residential,1724,91,13796160
+Triplicane,2177,1,commercial,219,785,39293650
+ECR,2258,1,residential,873,622,36209470
+Mylapore,1632,3,commercial,118,252,39602020
+Besant Nagar,967,4,residential,1430,1932,25593220
+Adyar,937,1,residential,1504,279,20677640
+Purasawalkam,1615,3,residential,175,95,27892450
+Chromepet,2752,3,residential,150,657,26560220
+T Nagar,2362,5,commercial,1614,530,59698100
+Adyar,839,2,commercial,1951,877,18625370
+Pammal,1656,5,commercial,548,1720,14729800
+Velachery,1985,1,residential,1822,571,29811060
+Pammal,872,1,residential,1236,149,7494240
+Perungudi,1955,5,commercial,1801,1188,27982430
+Pallikaranai,2681,1,commercial,422,1574,29556940
+Red Hills,2630,3,residential,925,701,18785710
+Perambur,920,3,commercial,962,1027,10480820
+Porur,2773,2,commercial,1545,145,33492950
+Egmore,2148,4,commercial,276,1775,49919200
+Tondiarpet,808,3,commercial,1894,1021,7990460
+Chromepet,2152,2,commercial,260,906,20694760
+Kotturpuram,2403,3,residential,1908,1992,55543920
+OMR,1678,4,commercial,943,1150,20642850
+Thiruvanmiyur,2204,4,residential,1217,266,51220510
+Tambaram,2730,4,residential,499,1954,25066890
