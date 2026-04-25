@@ -6,3 +6,4 @@ catboost
 joblib
 gunicorn
 folium
+geopy
